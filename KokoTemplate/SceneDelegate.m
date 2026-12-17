@@ -2,7 +2,7 @@
 //  SceneDelegate.m
 //  KokoTemplate
 //
-//  Created by Equipo Vacaciones on 27/11/26.
+//  Created by JESUS MANUEL CORTEZ NUÑEZ on 27/11/26.
 //  Copyright © 2026 Coppel. All rights reserved.
 //
 
