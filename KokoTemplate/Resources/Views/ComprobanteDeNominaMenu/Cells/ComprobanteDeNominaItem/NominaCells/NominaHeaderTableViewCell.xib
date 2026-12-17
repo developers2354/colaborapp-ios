@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-bold.ttf">
+            <string>Circular-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="nominaHeaderPayrollCell" id="KGk-i7-Jjw" customClass="NominaHeaderTableViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_keyboard_arrow_down" translatesAutoresizingMaskIntoConstraints="NO" id="hN3-tq-SJx">
+                        <rect key="frame" x="21" y="16" width="12" height="10"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="12" id="TDt-t0-l9S"/>
+                            <constraint firstAttribute="height" constant="10" id="xa7-XL-6CD"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ingresos" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tIm-PH-iGe">
+                        <rect key="frame" x="43" y="11" width="55.5" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="20" id="HYV-ha-FgE"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="14"/>
+                        <color key="textColor" name="Labels"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="$10,735.00" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" minimumFontSize="12" translatesAutoresizingMaskIntoConstraints="NO" id="o7d-gv-Zxd">
+                        <rect key="frame" x="223.5" y="11" width="90.5" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="20" id="J81-fW-v25"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="18"/>
+                        <color key="textColor" name="Labels"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <color key="backgroundColor" name="Background body"/>
+                <constraints>
+                    <constraint firstItem="hN3-tq-SJx" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="topMargin" constant="5" id="0yn-pn-PDP"/>
+                    <constraint firstItem="tIm-PH-iGe" firstAttribute="leading" secondItem="hN3-tq-SJx" secondAttribute="trailing" constant="10" id="Hol-Oe-GTe"/>
+                    <constraint firstItem="o7d-gv-Zxd" firstAttribute="trailing" secondItem="H2p-sc-9uM" secondAttribute="trailingMargin" constant="10" id="Nje-yL-oQE"/>
+                    <constraint firstItem="hN3-tq-SJx" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leadingMargin" constant="5" id="O9d-tk-10q"/>
+                    <constraint firstItem="tIm-PH-iGe" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="topMargin" id="jKZ-v4-8AW"/>
+                    <constraint firstItem="o7d-gv-Zxd" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="topMargin" id="sBT-cm-MpW"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <color key="backgroundColor" name="Background body"/>
+            <connections>
+                <outlet property="lblAmount" destination="o7d-gv-Zxd" id="Hjc-fz-5Za"/>
+                <outlet property="lblDescription" destination="tIm-PH-iGe" id="Fc6-r3-k4W"/>
+            </connections>
+            <point key="canvasLocation" x="137.59999999999999" y="21.589205397301352"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="ic_keyboard_arrow_down" width="64" height="64"/>
+        <namedColor name="Background body">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Labels">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

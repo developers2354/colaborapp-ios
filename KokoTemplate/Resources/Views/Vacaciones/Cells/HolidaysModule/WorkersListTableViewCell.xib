@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-bold.ttf">
+            <string>Circular-Bold</string>
+        </array>
+        <array key="lineto-circular-pro-book.ttf">
+            <string>Circular-Book</string>
+        </array>
+        <array key="lineto-circular-pro-medium.ttf">
+            <string>Circular-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="WorkerListCell" rowHeight="50" id="KGk-i7-Jjw" customClass="WorkersListTableViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="50"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="50"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="SbO-ek-8fb">
+                        <rect key="frame" x="19" y="6.5" width="37" height="37"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="37" id="Dwq-HP-Wy7"/>
+                            <constraint firstAttribute="height" constant="37" id="xXX-ge-8fc"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Andrea Osorio Aguilar" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RSI-sy-VFC">
+                        <rect key="frame" x="61" y="6" width="239" height="20"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="20" id="Zew-XS-GCX"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="16"/>
+                        <color key="textColor" name="Vacaciones_Text_Name"/>
+                        <color key="highlightedColor" name="Labels"/>
+                    </label>
+                    <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RXW-fi-SfO">
+                        <rect key="frame" x="7" y="21" width="7" height="7"/>
+                        <color key="backgroundColor" red="0.98039215690000003" green="0.62745098040000002" blue="0.1019607843" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="7" id="hUS-cD-rLS"/>
+                            <constraint firstAttribute="width" constant="7" id="nj8-SF-fNC"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <color key="textColor" name="Labels"/>
+                        <color key="highlightedColor" name="Labels"/>
+                    </label>
+                    <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Fecha inicio" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="RtH-y3-TcA">
+                        <rect key="frame" x="61" y="24" width="70" height="16"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="70" id="Ivs-hO-xhc"/>
+                            <constraint firstAttribute="height" constant="16" id="hSx-fb-NRm"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="13"/>
+                        <color key="textColor" name="Labels"/>
+                        <color key="highlightedColor" name="Labels"/>
+                    </label>
+                    <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Fecha fin" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Sc4-St-IGG">
+                        <rect key="frame" x="61" y="41" width="56" height="16"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="16" id="FrD-ef-wED"/>
+                            <constraint firstAttribute="width" constant="56" id="kGb-5A-Ygz"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="13"/>
+                        <color key="textColor" name="Labels"/>
+                        <color key="highlightedColor" name="Labels"/>
+                    </label>
+                    <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Jueves, 30-09-2019 " textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="PUU-vB-EkR">
+                        <rect key="frame" x="176" y="23" width="135" height="16"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="16" id="KQ8-3s-QkA"/>
+                            <constraint firstAttribute="width" constant="135" id="eIv-4W-IZ5"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="13"/>
+                        <color key="textColor" name="Labels"/>
+                        <color key="highlightedColor" name="Labels"/>
+                    </label>
+                    <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Lunes, 04-10-2019 " textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ZWs-9h-Adz">
+                        <rect key="frame" x="176" y="40" width="135" height="16"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="16" id="5e8-YC-abw"/>
+                            <constraint firstAttribute="width" constant="135" id="FGN-zQ-lHz"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="13"/>
+                        <color key="textColor" name="Labels"/>
+                        <color key="highlightedColor" name="Labels"/>
+                    </label>
+                    <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Pendiente Autorizado" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="S3i-qP-sqV">
+                        <rect key="frame" x="64" y="31" width="80" height="23"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="80" id="Fsd-La-XEE"/>
+                            <constraint firstAttribute="height" constant="23" id="slo-bd-0KW"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Circular-Medium" family="Circular" pointSize="12"/>
+                        <color key="textColor" name="Labels"/>
+                        <color key="highlightedColor" name="Labels"/>
+                    </label>
+                </subviews>
+                <color key="backgroundColor" name="Background body"/>
+                <constraints>
+                    <constraint firstItem="S3i-qP-sqV" firstAttribute="top" secondItem="RSI-sy-VFC" secondAttribute="bottom" constant="6" id="0Ha-19-9hr"/>
+                    <constraint firstItem="PUU-vB-EkR" firstAttribute="top" secondItem="RSI-sy-VFC" secondAttribute="bottom" constant="-2" id="0Hv-k5-1me"/>
+                    <constraint firstItem="SbO-ek-8fb" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="58h-FQ-wVo"/>
+                    <constraint firstItem="SbO-ek-8fb" firstAttribute="leading" secondItem="RXW-fi-SfO" secondAttribute="trailing" constant="5" id="6xN-Ip-jqP"/>
+                    <constraint firstAttribute="trailing" secondItem="PUU-vB-EkR" secondAttribute="trailing" constant="9" id="7Gb-8F-0Kf"/>
+                    <constraint firstItem="RSI-sy-VFC" firstAttribute="leading" secondItem="SbO-ek-8fb" secondAttribute="trailing" constant="5" id="8YF-BM-JLX"/>
+                    <constraint firstItem="RXW-fi-SfO" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="21" id="EMZ-uE-tGM"/>
+                    <constraint firstItem="ZWs-9h-Adz" firstAttribute="top" secondItem="PUU-vB-EkR" secondAttribute="bottom" constant="1" id="HsQ-ae-t3h"/>
+                    <constraint firstAttribute="trailing" secondItem="RSI-sy-VFC" secondAttribute="trailing" constant="20" id="ImJ-w1-BBt"/>
+                    <constraint firstItem="SbO-ek-8fb" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="19" id="K19-ca-fiN"/>
+                    <constraint firstItem="RtH-y3-TcA" firstAttribute="top" secondItem="RSI-sy-VFC" secondAttribute="bottom" constant="-1" id="PfL-sp-Uha"/>
+                    <constraint firstAttribute="trailing" secondItem="ZWs-9h-Adz" secondAttribute="trailing" constant="9" id="StQ-Gh-lh2"/>
+                    <constraint firstItem="S3i-qP-sqV" firstAttribute="leading" secondItem="SbO-ek-8fb" secondAttribute="trailing" constant="8" id="Y5N-gC-bGV"/>
+                    <constraint firstItem="Sc4-St-IGG" firstAttribute="top" secondItem="RtH-y3-TcA" secondAttribute="bottom" constant="1" id="YRc-Cg-zR6"/>
+                    <constraint firstItem="RtH-y3-TcA" firstAttribute="leading" secondItem="SbO-ek-8fb" secondAttribute="trailing" constant="5" id="hcM-kv-xxK"/>
+                    <constraint firstItem="Sc4-St-IGG" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="61" id="hpN-mt-3Rr"/>
+                    <constraint firstItem="RSI-sy-VFC" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="6" id="nD1-c0-JUP"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <connections>
+                <outlet property="dateDaysFinLabel" destination="ZWs-9h-Adz" id="2LE-wj-AMP"/>
+                <outlet property="dateDaysIniLabel" destination="PUU-vB-EkR" id="dgC-iE-zI8"/>
+                <outlet property="dateFinLabel" destination="Sc4-St-IGG" id="22n-S5-GUX"/>
+                <outlet property="dateIniLabel" destination="RtH-y3-TcA" id="0ae-da-wWc"/>
+                <outlet property="markLabel" destination="RXW-fi-SfO" id="RSE-L8-PTk"/>
+                <outlet property="statusLabel" destination="S3i-qP-sqV" id="f98-kH-nrx"/>
+                <outlet property="statusLabelWidthConstraint" destination="Fsd-La-XEE" id="q3D-Rs-c0e"/>
+                <outlet property="workersNameLabel" destination="RSI-sy-VFC" id="ovB-nV-e4a"/>
+                <outlet property="workersNameTopConstraint" destination="nD1-c0-JUP" id="0OV-wq-2xH"/>
+                <outlet property="workersProfileImage" destination="SbO-ek-8fb" id="FW6-In-p1E"/>
+            </connections>
+            <point key="canvasLocation" x="137.68115942028987" y="116.51785714285714"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <namedColor name="Background body">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Labels">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Vacaciones_Text_Name">
+            <color red="0.12941176470588237" green="0.12941176470588237" blue="0.12941176470588237" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-book.ttf">
+            <string>Circular-Book</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="FondoAhorroPayrollDetailViewController">
+            <connections>
+                <outlet property="lblAmmount" destination="BqY-e7-HDk" id="waH-Ua-DV4"/>
+                <outlet property="lblTitle" destination="3JL-yK-ELz" id="K9b-MA-tkz"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="50"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3JL-yK-ELz">
+                    <rect key="frame" x="16" y="34" width="222" height="24"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="24" id="fTN-3b-aRL"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="14"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="BqY-e7-HDk">
+                    <rect key="frame" x="246" y="34" width="113" height="24"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="24" id="CdP-aA-StE"/>
+                        <constraint firstAttribute="width" constant="113" id="Kvy-u1-SOi"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="14"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="Q5M-cg-NOt"/>
+            <color key="backgroundColor" name="Background body"/>
+            <constraints>
+                <constraint firstItem="3JL-yK-ELz" firstAttribute="top" secondItem="Q5M-cg-NOt" secondAttribute="top" constant="14" id="KK6-uP-aI6"/>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="trailing" secondItem="BqY-e7-HDk" secondAttribute="trailing" constant="16" id="PFO-tc-kGX"/>
+                <constraint firstItem="BqY-e7-HDk" firstAttribute="leading" secondItem="3JL-yK-ELz" secondAttribute="trailing" constant="8" id="jcN-jg-13F"/>
+                <constraint firstItem="3JL-yK-ELz" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" constant="16" id="r6f-8C-Y8P"/>
+                <constraint firstItem="BqY-e7-HDk" firstAttribute="top" secondItem="Q5M-cg-NOt" secondAttribute="top" constant="14" id="ra4-hr-dJg"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="30.5" y="-265"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="Background body">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21679"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-bold.ttf">
+            <string>Circular-Bold</string>
+        </array>
+        <array key="lineto-circular-pro-book.ttf">
+            <string>Circular-Book</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="CalculatorMonthCell" id="KGk-i7-Jjw" customClass="CalculatorDataShowMonthTableViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="72"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="72"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ESB-3K-2iM">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="72"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Intersection 3" translatesAutoresizingMaskIntoConstraints="NO" id="O0V-Qb-lLF">
+                                <rect key="frame" x="0.0" y="0.0" width="5" height="72"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="5" id="Hhs-H5-JyI"/>
+                                </constraints>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Mensualmente aportas a tu ahorro:" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2g6-9C-atW">
+                                <rect key="frame" x="25" y="17.666666666666671" width="143" height="37"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="37" id="3Jf-E4-1gC"/>
+                                    <constraint firstAttribute="width" constant="143" id="xNd-aB-UL0"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="14"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="MXN" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qcC-rT-aff">
+                                <rect key="frame" x="266" y="27" width="34" height="18"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="34" id="Usv-mT-HaO"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="14"/>
+                                <color key="textColor" red="0.0" green="0.34901960780000002" blue="0.61176470589999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="$212,123" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="tKT-ov-Ykq">
+                                <rect key="frame" x="181.33333333333334" y="23.333333333333336" width="76.666666666666657" height="25.333333333333336"/>
+                                <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="20"/>
+                                <color key="textColor" red="0.0" green="0.34901960780000002" blue="0.61176470589999998" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" red="0.93725490196078431" green="0.93725490196078431" blue="0.93725490196078431" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstAttribute="trailing" secondItem="qcC-rT-aff" secondAttribute="trailing" constant="20" id="7YQ-xT-pUI"/>
+                            <constraint firstItem="2g6-9C-atW" firstAttribute="centerY" secondItem="ESB-3K-2iM" secondAttribute="centerY" id="HwE-hU-mq2"/>
+                            <constraint firstItem="tKT-ov-Ykq" firstAttribute="centerY" secondItem="ESB-3K-2iM" secondAttribute="centerY" id="QvT-ml-amX"/>
+                            <constraint firstItem="qcC-rT-aff" firstAttribute="centerY" secondItem="ESB-3K-2iM" secondAttribute="centerY" id="WJN-ob-ma3"/>
+                            <constraint firstAttribute="bottom" secondItem="O0V-Qb-lLF" secondAttribute="bottom" id="az5-or-UuH"/>
+                            <constraint firstItem="2g6-9C-atW" firstAttribute="leading" secondItem="O0V-Qb-lLF" secondAttribute="trailing" constant="20" id="fAM-EH-oK9"/>
+                            <constraint firstItem="O0V-Qb-lLF" firstAttribute="leading" secondItem="ESB-3K-2iM" secondAttribute="leading" id="guk-Qy-fGi"/>
+                            <constraint firstItem="O0V-Qb-lLF" firstAttribute="top" secondItem="ESB-3K-2iM" secondAttribute="top" id="hsI-aQ-5Nh"/>
+                            <constraint firstItem="qcC-rT-aff" firstAttribute="leading" secondItem="tKT-ov-Ykq" secondAttribute="trailing" constant="8" symbolic="YES" id="uaA-UJ-67c"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <color key="backgroundColor" red="0.93725490196078431" green="0.93725490196078431" blue="0.93725490196078431" alpha="1" colorSpace="calibratedRGB"/>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="ESB-3K-2iM" secondAttribute="bottom" id="Hjf-Hh-dhs"/>
+                    <constraint firstItem="ESB-3K-2iM" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="SRe-Kv-o9n"/>
+                    <constraint firstItem="ESB-3K-2iM" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="T3D-Si-IC7"/>
+                    <constraint firstAttribute="trailing" secondItem="ESB-3K-2iM" secondAttribute="trailing" id="pR3-nr-svU"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <color key="backgroundColor" red="0.93725490199999995" green="0.93725490199999995" blue="0.93725490199999995" alpha="1" colorSpace="calibratedRGB"/>
+            <connections>
+                <outlet property="ammountLabel" destination="tKT-ov-Ykq" id="ghC-dy-x7A"/>
+                <outlet property="backView" destination="ESB-3K-2iM" id="1cY-EE-aEq"/>
+            </connections>
+            <point key="canvasLocation" x="138.93129770992365" y="41.549295774647888"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="Intersection 3" width="5" height="69.333335876464844"/>
+    </resources>
+</document>

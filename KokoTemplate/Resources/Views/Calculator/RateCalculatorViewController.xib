@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina5_9" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-book.ttf">
+            <string>Circular-Book</string>
+        </array>
+        <array key="lineto-circular-pro-medium.ttf">
+            <string>Circular-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="RateCalculatorViewController">
+            <connections>
+                <outlet property="changeTextView" destination="fTb-eb-2QS" id="Ccd-gc-pzT"/>
+                <outlet property="contentMainView" destination="uyM-8B-idP" id="9Ov-8O-6LL"/>
+                <outlet property="likeTextView" destination="oct-JM-3dD" id="ZlM-eV-9pa"/>
+                <outlet property="sendButton" destination="1Bs-Pf-6Hc" id="ugw-yq-0yQ"/>
+                <outlet property="starButton1" destination="ZvX-AR-2vm" id="51g-mO-SDP"/>
+                <outlet property="starButton2" destination="ZK1-lo-U3f" id="hRz-R8-MtH"/>
+                <outlet property="starButton3" destination="MJG-G9-Xmg" id="xC2-gX-ylG"/>
+                <outlet property="starButton4" destination="zlz-e2-FW4" id="Kxn-vp-M4I"/>
+                <outlet property="starbutton5" destination="8EW-Rf-loZ" id="Aww-WN-RHn"/>
+                <outlet property="titleView" destination="KgC-ea-Z1w" id="h2C-HO-JrB"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="812"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view alpha="0.80000000000000004" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="RgN-2D-nli">
+                    <rect key="frame" x="0.0" y="0.0" width="375" height="812"/>
+                    <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                </view>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="uyM-8B-idP">
+                    <rect key="frame" x="24" y="96.666666666666686" width="327" height="619"/>
+                    <subviews>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="KgC-ea-Z1w">
+                            <rect key="frame" x="0.0" y="0.0" width="327" height="72"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Califica tu experiencia" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Bqp-au-IhB">
+                                    <rect key="frame" x="61" y="24" width="205" height="25.333333333333329"/>
+                                    <fontDescription key="fontDescription" name="Circular-Medium" family="Circular" pointSize="20"/>
+                                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="kjA-PN-POd">
+                                    <rect key="frame" x="285" y="2" width="40" height="40"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="40" id="Qey-8Q-aAt"/>
+                                        <constraint firstAttribute="width" constant="40" id="huz-2i-ihT"/>
+                                    </constraints>
+                                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                    <state key="normal" image="icnExitShadow"/>
+                                    <connections>
+                                        <action selector="closeAction:" destination="-1" eventType="touchUpInside" id="ohM-TI-uPr"/>
+                                    </connections>
+                                </button>
+                            </subviews>
+                            <color key="backgroundColor" name="Primary"/>
+                            <constraints>
+                                <constraint firstItem="Bqp-au-IhB" firstAttribute="top" secondItem="KgC-ea-Z1w" secondAttribute="top" constant="24" id="Dfb-ej-jEV"/>
+                                <constraint firstAttribute="height" constant="72" id="UT2-MD-69x"/>
+                                <constraint firstAttribute="trailing" secondItem="kjA-PN-POd" secondAttribute="trailing" constant="2" id="WGE-Xl-TGa"/>
+                                <constraint firstItem="kjA-PN-POd" firstAttribute="top" secondItem="KgC-ea-Z1w" secondAttribute="top" constant="2" id="WOW-cI-OXD"/>
+                                <constraint firstItem="Bqp-au-IhB" firstAttribute="centerX" secondItem="KgC-ea-Z1w" secondAttribute="centerX" id="alX-HF-Tku"/>
+                            </constraints>
+                        </view>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="BiV-H8-EEy">
+                            <rect key="frame" x="0.0" y="223" width="327" height="288"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="¿Qué te gustó de la calculadora?" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Y2A-bM-cL4">
+                                    <rect key="frame" x="22" y="30" width="283" height="20.333333333333329"/>
+                                    <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="16"/>
+                                    <color key="textColor" name="Labels"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" text="Escríbenos un comentario" translatesAutoresizingMaskIntoConstraints="NO" id="oct-JM-3dD">
+                                    <rect key="frame" x="22" y="54.333333333333314" width="283" height="80"/>
+                                    <color key="backgroundColor" name="TextFields_Calculadora"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="80" id="f38-zm-jMM"/>
+                                    </constraints>
+                                    <color key="textColor" name="Text_gray_white"/>
+                                    <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="14"/>
+                                    <textInputTraits key="textInputTraits" autocapitalizationType="sentences" returnKeyType="done"/>
+                                </textView>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="¿Qué cambiarías de la calculadora?" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="49m-VT-Ogi">
+                                    <rect key="frame" x="22" y="154.33333333333331" width="283" height="20.333333333333343"/>
+                                    <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="16"/>
+                                    <color key="textColor" name="Labels"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <textView clipsSubviews="YES" multipleTouchEnabled="YES" tag="1" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" text="Escríbenos un comentario" translatesAutoresizingMaskIntoConstraints="NO" id="fTb-eb-2QS">
+                                    <rect key="frame" x="22" y="178.66666666666663" width="283" height="80"/>
+                                    <color key="backgroundColor" name="TextFields_Calculadora"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="80" id="KSe-F4-sc3"/>
+                                    </constraints>
+                                    <color key="textColor" name="Text_gray_white"/>
+                                    <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="14"/>
+                                    <textInputTraits key="textInputTraits" autocapitalizationType="sentences" returnKeyType="done"/>
+                                </textView>
+                            </subviews>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstItem="Y2A-bM-cL4" firstAttribute="top" secondItem="BiV-H8-EEy" secondAttribute="top" constant="30" id="2OY-mh-Cf1"/>
+                                <constraint firstAttribute="height" constant="288" id="96Z-Yq-3YP"/>
+                                <constraint firstItem="oct-JM-3dD" firstAttribute="leading" secondItem="BiV-H8-EEy" secondAttribute="leading" constant="22" id="Bt9-G9-vTb"/>
+                                <constraint firstAttribute="trailing" secondItem="49m-VT-Ogi" secondAttribute="trailing" constant="22" id="ITU-cL-tvO"/>
+                                <constraint firstAttribute="trailing" secondItem="fTb-eb-2QS" secondAttribute="trailing" constant="22" id="IsK-6z-7tL"/>
+                                <constraint firstItem="fTb-eb-2QS" firstAttribute="leading" secondItem="BiV-H8-EEy" secondAttribute="leading" constant="22" id="KFx-s9-eRg"/>
+                                <constraint firstItem="fTb-eb-2QS" firstAttribute="top" secondItem="49m-VT-Ogi" secondAttribute="bottom" constant="4" id="WBQ-I1-EsT"/>
+                                <constraint firstAttribute="trailing" secondItem="oct-JM-3dD" secondAttribute="trailing" constant="22" id="aLi-aS-u9m"/>
+                                <constraint firstItem="Y2A-bM-cL4" firstAttribute="leading" secondItem="BiV-H8-EEy" secondAttribute="leading" constant="22" id="d4s-3J-eA3"/>
+                                <constraint firstItem="oct-JM-3dD" firstAttribute="top" secondItem="Y2A-bM-cL4" secondAttribute="bottom" constant="4" id="fuB-SS-LDB"/>
+                                <constraint firstAttribute="trailing" secondItem="Y2A-bM-cL4" secondAttribute="trailing" constant="22" id="pqO-WX-HyJ"/>
+                                <constraint firstItem="49m-VT-Ogi" firstAttribute="leading" secondItem="BiV-H8-EEy" secondAttribute="leading" constant="22" id="yv3-PR-xng"/>
+                                <constraint firstItem="49m-VT-Ogi" firstAttribute="top" secondItem="oct-JM-3dD" secondAttribute="bottom" constant="20" id="zCl-pN-3dP"/>
+                            </constraints>
+                        </view>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="¿Cómo calificarías tu experiencia al usar la calculadora?" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eTf-p7-hdw">
+                            <rect key="frame" x="24" y="101.99999999999999" width="279" height="40.666666666666671"/>
+                            <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="16"/>
+                            <color key="textColor" name="Labels"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <stackView opaque="NO" contentMode="scaleToFill" distribution="fillProportionally" translatesAutoresizingMaskIntoConstraints="NO" id="9hc-xs-CEA">
+                            <rect key="frame" x="23" y="160.66666666666663" width="281" height="38"/>
+                            <subviews>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ZvX-AR-2vm">
+                                    <rect key="frame" x="0.0" y="0.0" width="56.333333333333336" height="38"/>
+                                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                    <state key="normal" image="noun-star-empty-5281701"/>
+                                    <connections>
+                                        <action selector="rateAction:" destination="-1" eventType="touchUpInside" id="09u-Ox-gjE"/>
+                                    </connections>
+                                </button>
+                                <button opaque="NO" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ZK1-lo-U3f">
+                                    <rect key="frame" x="56.333333333333329" y="0.0" width="56" height="38"/>
+                                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                    <state key="normal" image="noun-star-empty-5281701"/>
+                                    <connections>
+                                        <action selector="rateAction:" destination="-1" eventType="touchUpInside" id="XGB-YZ-WkV"/>
+                                    </connections>
+                                </button>
+                                <button opaque="NO" tag="2" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="MJG-G9-Xmg">
+                                    <rect key="frame" x="112.33333333333333" y="0.0" width="56.333333333333329" height="38"/>
+                                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                    <state key="normal" image="noun-star-empty-5281701"/>
+                                    <connections>
+                                        <action selector="rateAction:" destination="-1" eventType="touchUpInside" id="y5r-2v-wDG"/>
+                                    </connections>
+                                </button>
+                                <button opaque="NO" tag="3" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zlz-e2-FW4">
+                                    <rect key="frame" x="168.66666666666666" y="0.0" width="56" height="38"/>
+                                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                    <state key="normal" image="noun-star-empty-5281701"/>
+                                    <connections>
+                                        <action selector="rateAction:" destination="-1" eventType="touchUpInside" id="Nkc-lI-9p8"/>
+                                    </connections>
+                                </button>
+                                <button opaque="NO" tag="4" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8EW-Rf-loZ">
+                                    <rect key="frame" x="224.66666666666669" y="0.0" width="56.333333333333314" height="38"/>
+                                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                    <state key="normal" image="noun-star-empty-5281701"/>
+                                    <connections>
+                                        <action selector="rateAction:" destination="-1" eventType="touchUpInside" id="oOt-xb-bEw"/>
+                                    </connections>
+                                </button>
+                            </subviews>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="38" id="UOU-Jw-Gnm"/>
+                            </constraints>
+                        </stackView>
+                        <button opaque="NO" userInteractionEnabled="NO" alpha="0.16" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="1Bs-Pf-6Hc">
+                            <rect key="frame" x="30" y="541" width="267" height="48"/>
+                            <color key="backgroundColor" name="Primary"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="48" id="jh9-0m-npr"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="16"/>
+                            <color key="tintColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" title="Enviar">
+                                <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </state>
+                            <connections>
+                                <action selector="sendAction:" destination="-1" eventType="touchUpInside" id="23q-DI-OVB"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" name="Background body"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="eTf-p7-hdw" secondAttribute="trailing" constant="24" id="1G7-bj-RvH"/>
+                        <constraint firstItem="eTf-p7-hdw" firstAttribute="leading" secondItem="uyM-8B-idP" secondAttribute="leading" constant="24" id="FFq-PP-PYQ"/>
+                        <constraint firstItem="1Bs-Pf-6Hc" firstAttribute="leading" secondItem="uyM-8B-idP" secondAttribute="leading" constant="30" id="GXb-kg-Ml4"/>
+                        <constraint firstItem="eTf-p7-hdw" firstAttribute="top" secondItem="KgC-ea-Z1w" secondAttribute="bottom" constant="30" id="Hsi-W7-t8e"/>
+                        <constraint firstAttribute="height" constant="619" id="KGA-sM-gPL"/>
+                        <constraint firstAttribute="trailing" secondItem="KgC-ea-Z1w" secondAttribute="trailing" id="Tug-JW-N1I"/>
+                        <constraint firstAttribute="trailing" secondItem="BiV-H8-EEy" secondAttribute="trailing" id="Z9p-nD-mEP"/>
+                        <constraint firstItem="9hc-xs-CEA" firstAttribute="leading" secondItem="uyM-8B-idP" secondAttribute="leading" constant="23" id="atB-8w-c8O"/>
+                        <constraint firstItem="9hc-xs-CEA" firstAttribute="top" secondItem="eTf-p7-hdw" secondAttribute="bottom" constant="18" id="byX-Ub-XcK"/>
+                        <constraint firstItem="KgC-ea-Z1w" firstAttribute="top" secondItem="uyM-8B-idP" secondAttribute="top" id="dER-8o-ud0"/>
+                        <constraint firstItem="KgC-ea-Z1w" firstAttribute="leading" secondItem="uyM-8B-idP" secondAttribute="leading" id="dur-0R-yNS"/>
+                        <constraint firstItem="1Bs-Pf-6Hc" firstAttribute="top" secondItem="BiV-H8-EEy" secondAttribute="bottom" constant="30" id="eKF-YN-aPh"/>
+                        <constraint firstItem="BiV-H8-EEy" firstAttribute="top" secondItem="KgC-ea-Z1w" secondAttribute="bottom" constant="151" id="eMd-ar-Q3n"/>
+                        <constraint firstItem="BiV-H8-EEy" firstAttribute="leading" secondItem="uyM-8B-idP" secondAttribute="leading" id="mfC-YK-yUR"/>
+                        <constraint firstAttribute="trailing" secondItem="9hc-xs-CEA" secondAttribute="trailing" constant="23" id="pXX-zK-lOv"/>
+                        <constraint firstAttribute="bottom" secondItem="1Bs-Pf-6Hc" secondAttribute="bottom" constant="30" id="v8O-4k-yah"/>
+                        <constraint firstAttribute="trailing" secondItem="1Bs-Pf-6Hc" secondAttribute="trailing" constant="30" id="zMj-rD-bPT"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="Q5M-cg-NOt"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="uyM-8B-idP" firstAttribute="centerY" secondItem="i5M-Pr-FkT" secondAttribute="centerY" id="Ekv-YZ-6Aw"/>
+                <constraint firstItem="uyM-8B-idP" firstAttribute="centerX" secondItem="i5M-Pr-FkT" secondAttribute="centerX" id="NFi-3T-K0O"/>
+                <constraint firstItem="uyM-8B-idP" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" constant="24" id="Zps-gM-nIY"/>
+                <constraint firstAttribute="trailing" secondItem="RgN-2D-nli" secondAttribute="trailing" id="ctA-No-mdo"/>
+                <constraint firstAttribute="bottom" secondItem="RgN-2D-nli" secondAttribute="bottom" id="ftB-G3-j5g"/>
+                <constraint firstItem="RgN-2D-nli" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" id="g9L-PE-VAn"/>
+                <constraint firstItem="RgN-2D-nli" firstAttribute="leading" secondItem="i5M-Pr-FkT" secondAttribute="leading" id="gxP-es-W6o"/>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="trailing" secondItem="uyM-8B-idP" secondAttribute="trailing" constant="24" id="lDZ-BH-Xxo"/>
+            </constraints>
+            <point key="canvasLocation" x="136.80000000000001" y="41.379310344827587"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="icnExitShadow" width="19" height="19"/>
+        <image name="noun-star-empty-5281701" width="36.333332061767578" height="35"/>
+        <namedColor name="Background body">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Labels">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Primary">
+            <color red="0.10980392156862745" green="0.25882352941176473" blue="0.90980392156862744" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="TextFields_Calculadora">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Text_gray_white">
+            <color red="0.37254901960784315" green="0.37647058823529411" blue="0.3843137254901961" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

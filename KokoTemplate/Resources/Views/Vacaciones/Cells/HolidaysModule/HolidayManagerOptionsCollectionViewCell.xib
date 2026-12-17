@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-book.ttf">
+            <string>Circular-Book</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="HolidayManagerOptionsCell" id="gTV-IL-0wX" customClass="HolidayManagerOptionsCollectionViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="148" height="148"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="148" height="148"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="7xo-wh-NXQ">
+                        <rect key="frame" x="0.0" y="0.0" width="148" height="148"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="X0i-gQ-wE9">
+                                <rect key="frame" x="19" y="87" width="110" height="38"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="38" id="qj8-Jv-Q5D"/>
+                                </constraints>
+                                <string key="text">Solicitud 
+de vacaciones</string>
+                                <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="12"/>
+                                <color key="textColor" name="Labels"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="icono_vacaciones_gerente_solicitudes" translatesAutoresizingMaskIntoConstraints="NO" id="w9V-0f-uRW">
+                                <rect key="frame" x="46" y="23" width="56" height="56"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="56" id="EiK-rC-C4T"/>
+                                    <constraint firstAttribute="width" constant="56" id="yfO-8W-LgR"/>
+                                </constraints>
+                            </imageView>
+                        </subviews>
+                        <color key="backgroundColor" name="button_gay_drakBlue"/>
+                        <constraints>
+                            <constraint firstItem="w9V-0f-uRW" firstAttribute="top" secondItem="7xo-wh-NXQ" secondAttribute="top" constant="23" id="0j4-H3-GlF"/>
+                            <constraint firstAttribute="height" constant="148" id="Qnd-BY-eZ4"/>
+                            <constraint firstAttribute="trailing" secondItem="X0i-gQ-wE9" secondAttribute="trailing" constant="19" id="dw0-G5-hs0"/>
+                            <constraint firstItem="X0i-gQ-wE9" firstAttribute="leading" secondItem="7xo-wh-NXQ" secondAttribute="leading" constant="19" id="kKq-6s-oZn"/>
+                            <constraint firstItem="X0i-gQ-wE9" firstAttribute="top" secondItem="w9V-0f-uRW" secondAttribute="bottom" constant="8" id="sgp-gn-OKp"/>
+                            <constraint firstItem="w9V-0f-uRW" firstAttribute="centerX" secondItem="7xo-wh-NXQ" secondAttribute="centerX" id="vbr-bG-k05"/>
+                            <constraint firstAttribute="width" constant="148" id="x41-o5-aHR"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="SEy-5g-ep8"/>
+            <constraints>
+                <constraint firstItem="7xo-wh-NXQ" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="CNI-CT-udp"/>
+                <constraint firstAttribute="trailing" secondItem="7xo-wh-NXQ" secondAttribute="trailing" id="FxW-6V-wCs"/>
+                <constraint firstAttribute="bottom" secondItem="7xo-wh-NXQ" secondAttribute="bottom" id="IIL-hH-wzB"/>
+                <constraint firstItem="7xo-wh-NXQ" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="YT7-Vt-cLu"/>
+            </constraints>
+            <connections>
+                <outlet property="optionHolidayView" destination="7xo-wh-NXQ" id="JJm-1t-65g"/>
+                <outlet property="optionImage" destination="w9V-0f-uRW" id="hBZ-B4-PT6"/>
+                <outlet property="optionTextLabel" destination="X0i-gQ-wE9" id="1wX-Ep-6wO"/>
+            </connections>
+            <point key="canvasLocation" x="139" y="153"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="icono_vacaciones_gerente_solicitudes" width="48.5" height="48"/>
+        <namedColor name="Labels">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="button_gay_drakBlue">
+            <color red="0.9790225625038147" green="0.9790225625038147" blue="0.9790225625038147" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

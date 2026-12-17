@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_0" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-bold.ttf">
+            <string>Circular-Bold</string>
+        </array>
+        <array key="lineto-circular-pro-book.ttf">
+            <string>Circular-Book</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="AlertViewController">
+            <connections>
+                <outlet property="alertImage" destination="uEr-7R-sZc" id="Wya-AX-PAa"/>
+                <outlet property="alertView" destination="pTJ-gt-sWl" id="uMB-DP-FFJ"/>
+                <outlet property="alertViewHeight" destination="YLU-LK-9ge" id="Hri-KB-LYF"/>
+                <outlet property="btnAccept" destination="eKW-RI-zoW" id="4gb-wl-E9a"/>
+                <outlet property="btnCancel" destination="qaZ-g4-nwJ" id="Sao-gG-bwh"/>
+                <outlet property="btnCancelHeight" destination="erN-qd-frl" id="Cwf-7L-ZSL"/>
+                <outlet property="btnCancelToDown" destination="bhd-q9-Aqm" id="jkh-7k-f0N"/>
+                <outlet property="btnOkHeight" destination="LmH-Kh-8tV" id="f2t-VC-9hY"/>
+                <outlet property="btnOkTobtnCancel" destination="lbj-qh-dIE" id="q3f-SY-X2r"/>
+                <outlet property="imageHeight" destination="DTD-jl-P0U" id="tTK-FW-RbK"/>
+                <outlet property="imageWidth" destination="bPQ-Xm-Mcm" id="ZCx-xO-haF"/>
+                <outlet property="lblMessage" destination="zMn-Ex-QhM" id="iAm-FX-6g2"/>
+                <outlet property="lblMessageHeightCheck" destination="t6B-kV-inZ" id="Dk7-N2-e3y"/>
+                <outlet property="lblMessageTobtnOk" destination="R6Q-Mo-DVg" id="ohS-y0-8dQ"/>
+                <outlet property="lblTitle" destination="6gt-FO-G2F" id="9gB-v1-viF"/>
+                <outlet property="lblTitleHeight" destination="TIN-Xg-d7r" id="LMl-ht-dhP"/>
+                <outlet property="lblTitleTolblMessage" destination="fi1-aU-lp4" id="XMs-tO-F3J"/>
+                <outlet property="seccondBtnHeight" destination="Q6y-pM-k9Z" id="Kpo-xe-XKJ"/>
+                <outlet property="seccondBtnOkTobtnCancel" destination="Cnr-sd-ndL" id="YSV-jw-5Jq"/>
+                <outlet property="seccondBtnToDown" destination="EFx-Lk-Nff" id="kan-ss-lLS"/>
+                <outlet property="secondBtnAccept" destination="swz-OI-mle" id="psw-VQ-In9"/>
+                <outlet property="topToImage" destination="Lfc-cM-WzB" id="n1d-Gw-YF5"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view alpha="0.29999999999999999" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="cvE-FY-kUs">
+                    <rect key="frame" x="0.0" y="0.0" width="320" height="568"/>
+                    <color key="backgroundColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                </view>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="pTJ-gt-sWl">
+                    <rect key="frame" x="46" y="127.5" width="228" height="333"/>
+                    <subviews>
+                        <button hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="eKW-RI-zoW" customClass="UIBaseButton">
+                            <rect key="frame" x="63" y="223" width="102" height="40"/>
+                            <color key="backgroundColor" name="Background_Body_FondoDeAhorro"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="40" id="LmH-Kh-8tV"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="16"/>
+                            <state key="normal" title="Aceptar">
+                                <color key="titleColor" name="Labels"/>
+                            </state>
+                            <connections>
+                                <action selector="okButtonPressed:" destination="-1" eventType="touchUpInside" id="HSg-p3-feX"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="qaZ-g4-nwJ" customClass="UIBaseButton">
+                            <rect key="frame" x="16" y="282" width="94" height="40"/>
+                            <color key="backgroundColor" name="Background_Body_FondoDeAhorro"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="40" id="erN-qd-frl"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="16"/>
+                            <state key="normal" title="Cancelar">
+                                <color key="titleColor" name="Labels"/>
+                            </state>
+                            <connections>
+                                <action selector="cancelButtonPressed:" destination="-1" eventType="touchUpInside" id="Cbr-91-JKY"/>
+                            </connections>
+                        </button>
+                        <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_alert" translatesAutoresizingMaskIntoConstraints="NO" id="uEr-7R-sZc">
+                            <rect key="frame" x="75.5" y="14" width="76" height="76"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="76" id="DTD-jl-P0U"/>
+                                <constraint firstAttribute="width" constant="76" id="bPQ-Xm-Mcm"/>
+                            </constraints>
+                        </imageView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Title" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="4" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="6gt-FO-G2F">
+                            <rect key="frame" x="17" y="83" width="192" height="44"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="44" id="TIN-Xg-d7r"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="20"/>
+                            <color key="textColor" name="Labels Blancas"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Message" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="zMn-Ex-QhM">
+                            <rect key="frame" x="17" y="132" width="192" height="80"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="80" id="t6B-kV-inZ"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="14"/>
+                            <color key="textColor" name="Labels Blancas"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="swz-OI-mle" customClass="UIBaseButton">
+                            <rect key="frame" x="118" y="282" width="94" height="40"/>
+                            <color key="backgroundColor" name="Background_Body_FondoDeAhorro"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="40" id="Q6y-pM-k9Z"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="16"/>
+                            <state key="normal" title="Aceptar">
+                                <color key="titleColor" name="Labels"/>
+                            </state>
+                            <connections>
+                                <action selector="okSecondButtonPressed:" destination="-1" eventType="touchUpInside" id="sqL-0n-4Yd"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" name="Alert_Backgroud_duo"/>
+                    <constraints>
+                        <constraint firstItem="qaZ-g4-nwJ" firstAttribute="leading" secondItem="pTJ-gt-sWl" secondAttribute="leading" constant="16" id="9LU-MQ-nS1"/>
+                        <constraint firstItem="swz-OI-mle" firstAttribute="top" secondItem="eKW-RI-zoW" secondAttribute="bottom" constant="19" id="Cnr-sd-ndL"/>
+                        <constraint firstAttribute="bottom" secondItem="swz-OI-mle" secondAttribute="bottom" constant="11" id="EFx-Lk-Nff"/>
+                        <constraint firstItem="uEr-7R-sZc" firstAttribute="top" secondItem="pTJ-gt-sWl" secondAttribute="top" constant="14" id="Lfc-cM-WzB"/>
+                        <constraint firstItem="eKW-RI-zoW" firstAttribute="top" secondItem="zMn-Ex-QhM" secondAttribute="bottom" constant="11" id="R6Q-Mo-DVg"/>
+                        <constraint firstItem="uEr-7R-sZc" firstAttribute="centerX" secondItem="pTJ-gt-sWl" secondAttribute="centerX" constant="-0.5" id="RcP-nP-AdO"/>
+                        <constraint firstAttribute="trailing" secondItem="6gt-FO-G2F" secondAttribute="trailing" constant="19" id="VKL-tL-ra1"/>
+                        <constraint firstItem="zMn-Ex-QhM" firstAttribute="leading" secondItem="pTJ-gt-sWl" secondAttribute="leading" constant="17" id="XRa-gI-sNq"/>
+                        <constraint firstAttribute="height" constant="333" id="YLU-LK-9ge"/>
+                        <constraint firstAttribute="bottom" secondItem="qaZ-g4-nwJ" secondAttribute="bottom" constant="11" id="bhd-q9-Aqm"/>
+                        <constraint firstAttribute="trailing" secondItem="zMn-Ex-QhM" secondAttribute="trailing" constant="19" id="dlj-GZ-Nxw"/>
+                        <constraint firstItem="swz-OI-mle" firstAttribute="leading" secondItem="qaZ-g4-nwJ" secondAttribute="trailing" constant="8" id="dxG-pz-gyE"/>
+                        <constraint firstItem="zMn-Ex-QhM" firstAttribute="top" secondItem="6gt-FO-G2F" secondAttribute="bottom" constant="5" id="fi1-aU-lp4"/>
+                        <constraint firstAttribute="trailing" secondItem="swz-OI-mle" secondAttribute="trailing" constant="16" id="fnR-70-DY5"/>
+                        <constraint firstItem="qaZ-g4-nwJ" firstAttribute="top" secondItem="eKW-RI-zoW" secondAttribute="bottom" constant="19" id="lbj-qh-dIE"/>
+                        <constraint firstItem="6gt-FO-G2F" firstAttribute="leading" secondItem="pTJ-gt-sWl" secondAttribute="leading" constant="17" id="vYo-j1-6Ah"/>
+                        <constraint firstItem="qaZ-g4-nwJ" firstAttribute="width" secondItem="swz-OI-mle" secondAttribute="width" id="xaX-2B-ga2"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="Q5M-cg-NOt"/>
+            <constraints>
+                <constraint firstItem="eKW-RI-zoW" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" constant="109" id="5eG-aT-bAj"/>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="trailing" secondItem="pTJ-gt-sWl" secondAttribute="trailing" constant="46" id="7ct-pL-Gqi"/>
+                <constraint firstItem="pTJ-gt-sWl" firstAttribute="centerY" secondItem="Q5M-cg-NOt" secondAttribute="centerY" id="AaD-ya-9OA"/>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="trailing" secondItem="cvE-FY-kUs" secondAttribute="trailing" id="H5h-FX-2wr"/>
+                <constraint firstItem="pTJ-gt-sWl" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" constant="46" id="KiV-fy-MDL"/>
+                <constraint firstAttribute="bottom" secondItem="cvE-FY-kUs" secondAttribute="bottom" id="PlO-TC-TJc"/>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="trailing" secondItem="eKW-RI-zoW" secondAttribute="trailing" constant="109" id="QHo-vJ-VVt"/>
+                <constraint firstAttribute="top" secondItem="cvE-FY-kUs" secondAttribute="top" id="TOZ-uc-cdt"/>
+                <constraint firstItem="pTJ-gt-sWl" firstAttribute="centerX" secondItem="Q5M-cg-NOt" secondAttribute="centerX" id="mRL-1X-2ag"/>
+                <constraint firstItem="cvE-FY-kUs" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" id="prj-2k-dRK"/>
+            </constraints>
+            <point key="canvasLocation" x="33.5" y="53.5"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="ic_alert" width="140" height="140"/>
+        <namedColor name="Alert_Backgroud_duo">
+            <color red="0.10980392156862745" green="0.25882352941176473" blue="0.90980392156862744" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Background_Body_FondoDeAhorro">
+            <color red="0.95294117647058818" green="0.95294117647058818" blue="0.95294117647058818" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Labels">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Labels Blancas">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

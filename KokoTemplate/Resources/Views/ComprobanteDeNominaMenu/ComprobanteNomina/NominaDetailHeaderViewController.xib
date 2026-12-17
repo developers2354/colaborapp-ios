@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-bold.ttf">
+            <string>Circular-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="NominaDetailHeaderViewController">
+            <connections>
+                <outlet property="lblAmmount" destination="BZB-hM-pVb" id="uZo-02-ft1"/>
+                <outlet property="lblDescription" destination="TgN-Wn-4vJ" id="35N-YU-u2x"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="330" height="40"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Ingresos" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="TgN-Wn-4vJ">
+                    <rect key="frame" x="22" y="30" width="143" height="20"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="20" id="IHy-I6-GuP"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="14"/>
+                    <nil key="highlightedColor"/>
+                    <color key="shadowColor" systemColor="secondaryLabelColor"/>
+                </label>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="$10,735.00" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="BZB-hM-pVb">
+                    <rect key="frame" x="200" y="30" width="100" height="20"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="20" id="LnX-8G-mrz"/>
+                        <constraint firstAttribute="width" constant="100" id="tqE-a4-kYB"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="18"/>
+                    <nil key="highlightedColor"/>
+                    <color key="shadowColor" systemColor="secondaryLabelColor"/>
+                </label>
+                <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="ic_keyboard_arrow_down" translatesAutoresizingMaskIntoConstraints="NO" id="cmw-ZS-sLD">
+                    <rect key="frame" x="0.0" y="36" width="12" height="10"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="10" id="FE2-DG-tPe"/>
+                        <constraint firstAttribute="width" constant="12" id="ygG-4Z-RSi"/>
+                    </constraints>
+                </imageView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="Q5M-cg-NOt"/>
+            <color key="backgroundColor" name="Background body"/>
+            <constraints>
+                <constraint firstItem="TgN-Wn-4vJ" firstAttribute="top" secondItem="Q5M-cg-NOt" secondAttribute="top" constant="10" id="Ec9-O4-4WJ"/>
+                <constraint firstItem="BZB-hM-pVb" firstAttribute="top" secondItem="Q5M-cg-NOt" secondAttribute="top" constant="10" id="LMd-Aj-z8a"/>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="trailing" secondItem="BZB-hM-pVb" secondAttribute="trailing" constant="30" id="Ny0-oZ-C6w"/>
+                <constraint firstItem="BZB-hM-pVb" firstAttribute="leading" secondItem="TgN-Wn-4vJ" secondAttribute="trailing" constant="35" id="RBU-u4-jag"/>
+                <constraint firstItem="TgN-Wn-4vJ" firstAttribute="leading" secondItem="cmw-ZS-sLD" secondAttribute="trailing" constant="10" id="TTS-fY-e12"/>
+                <constraint firstItem="cmw-ZS-sLD" firstAttribute="top" secondItem="Q5M-cg-NOt" secondAttribute="top" constant="16" id="aZm-NX-bU3"/>
+                <constraint firstItem="cmw-ZS-sLD" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" id="g2H-jB-zzc"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="14" y="-176"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="ic_keyboard_arrow_down" width="64" height="64"/>
+        <namedColor name="Background body">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>

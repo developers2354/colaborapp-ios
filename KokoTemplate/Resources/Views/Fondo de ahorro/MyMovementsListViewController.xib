@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-book.ttf">
+            <string>Circular-Book</string>
+        </array>
+        <array key="lineto-circular-pro-medium.ttf">
+            <string>Circular-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="MyMovementsListViewController">
+            <connections>
+                <outlet property="chatButton" destination="zBk-CA-zNg" id="mK3-Hv-EQM"/>
+                <outlet property="headerView" destination="PSp-bL-3jx" id="8dq-9I-tpU"/>
+                <outlet property="movementsTableView" destination="uod-Se-oVX" id="4i2-pa-gWf"/>
+                <outlet property="notificationBadgeZendesk" destination="iGP-FV-IaV" id="u7t-Sa-ZAp"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="PSp-bL-3jx">
+                    <rect key="frame" x="0.0" y="0.0" width="414" height="75"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Mis movimientos" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="YHA-1H-esJ">
+                            <rect key="frame" x="57" y="38" width="140.5" height="24"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="24" id="Hgw-Mb-EZO"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Medium" family="Circular" pointSize="18"/>
+                            <color key="textColor" name="Labels"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="SLs-FM-jjs">
+                            <rect key="frame" x="8" y="27" width="46" height="46"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="46" id="P1x-wa-3mi"/>
+                                <constraint firstAttribute="width" constant="46" id="UrY-ax-4tj"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <state key="normal" image="wv_left_icon">
+                                <color key="titleColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </state>
+                            <connections>
+                                <action selector="backAction:" destination="-1" eventType="touchUpInside" id="gCu-PD-ZiI"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zBk-CA-zNg">
+                            <rect key="frame" x="367" y="28" width="44" height="44"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="44" id="4lT-WK-ch2"/>
+                                <constraint firstAttribute="height" constant="44" id="GrT-8g-1Hn"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="iconChat"/>
+                            <connections>
+                                <action selector="chatButtonAction:" destination="-1" eventType="touchUpInside" id="R69-t3-QG9"/>
+                            </connections>
+                        </button>
+                        <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="minibadge" translatesAutoresizingMaskIntoConstraints="NO" id="iGP-FV-IaV">
+                            <rect key="frame" x="391" y="35" width="15" height="15"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="15" id="TKM-i1-OIJ"/>
+                                <constraint firstAttribute="height" constant="15" id="wXW-Bs-icy"/>
+                            </constraints>
+                        </imageView>
+                    </subviews>
+                    <viewLayoutGuide key="safeArea" id="3fC-li-06O"/>
+                    <color key="backgroundColor" name="Background body"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="iGP-FV-IaV" secondAttribute="trailing" constant="8" id="2Dt-dD-T5r"/>
+                        <constraint firstItem="zBk-CA-zNg" firstAttribute="top" secondItem="PSp-bL-3jx" secondAttribute="top" constant="28" id="KmQ-OL-Lub"/>
+                        <constraint firstItem="SLs-FM-jjs" firstAttribute="leading" secondItem="PSp-bL-3jx" secondAttribute="leading" constant="8" id="QfN-in-5c3"/>
+                        <constraint firstAttribute="trailing" secondItem="zBk-CA-zNg" secondAttribute="trailing" constant="3" id="all-z3-KUR"/>
+                        <constraint firstItem="YHA-1H-esJ" firstAttribute="leading" secondItem="SLs-FM-jjs" secondAttribute="trailing" constant="3" id="dir-Fa-hRp"/>
+                        <constraint firstAttribute="bottom" secondItem="YHA-1H-esJ" secondAttribute="bottom" constant="13" id="f79-up-Ck4"/>
+                        <constraint firstItem="iGP-FV-IaV" firstAttribute="top" secondItem="PSp-bL-3jx" secondAttribute="top" constant="35" id="fpi-85-TcJ"/>
+                        <constraint firstAttribute="bottom" secondItem="SLs-FM-jjs" secondAttribute="bottom" constant="2" id="xBr-hz-VaT"/>
+                        <constraint firstAttribute="height" constant="75" id="yNk-sx-ox6"/>
+                    </constraints>
+                </view>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Tus últimos movimientos" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eNk-AZ-zyt">
+                    <rect key="frame" x="24" y="99" width="366" height="18"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="18" id="Zfh-gd-kls"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="14"/>
+                    <color key="textColor" name="Labels"/>
+                    <color key="highlightedColor" name="Background_Body_FondoDeAhorro"/>
+                </label>
+                <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="none" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="-1" estimatedSectionHeaderHeight="-1" sectionFooterHeight="-1" estimatedSectionFooterHeight="-1" translatesAutoresizingMaskIntoConstraints="NO" id="uod-Se-oVX">
+                    <rect key="frame" x="0.0" y="152" width="414" height="710"/>
+                    <color key="backgroundColor" name="Background_Body_FondoDeAhorro_Gray"/>
+                    <color key="separatorColor" name="Background_Body_FondoDeAhorro"/>
+                    <color key="sectionIndexColor" name="Labels Blancas"/>
+                    <color key="sectionIndexBackgroundColor" name="Background_Body_FondoDeAhorro"/>
+                </tableView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="Q5M-cg-NOt"/>
+            <color key="backgroundColor" name="Background body"/>
+            <constraints>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="trailing" secondItem="eNk-AZ-zyt" secondAttribute="trailing" constant="24" id="470-ja-4ad"/>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="trailing" secondItem="uod-Se-oVX" secondAttribute="trailing" id="C82-Rr-pJ9"/>
+                <constraint firstItem="uod-Se-oVX" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" id="CTE-J8-ReG"/>
+                <constraint firstItem="eNk-AZ-zyt" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" constant="24" id="Hui-Jo-5es"/>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="trailing" secondItem="PSp-bL-3jx" secondAttribute="trailing" id="Ld4-gF-uko"/>
+                <constraint firstItem="PSp-bL-3jx" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" id="PEk-XP-2zv"/>
+                <constraint firstItem="eNk-AZ-zyt" firstAttribute="top" secondItem="PSp-bL-3jx" secondAttribute="bottom" constant="24" id="f6G-qD-UbU"/>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="bottom" secondItem="uod-Se-oVX" secondAttribute="bottom" id="gXC-50-fZO"/>
+                <constraint firstItem="uod-Se-oVX" firstAttribute="top" secondItem="eNk-AZ-zyt" secondAttribute="bottom" constant="35" id="jrl-yy-jCC"/>
+                <constraint firstItem="PSp-bL-3jx" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" id="lQq-ap-xuX"/>
+            </constraints>
+            <point key="canvasLocation" x="137.68115942028987" y="152.67857142857142"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="iconChat" width="25" height="24"/>
+        <image name="minibadge" width="12" height="12"/>
+        <image name="wv_left_icon" width="25" height="24"/>
+        <namedColor name="Background body">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Background_Body_FondoDeAhorro">
+            <color red="0.95294117647058818" green="0.95294117647058818" blue="0.95294117647058818" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Background_Body_FondoDeAhorro_Gray">
+            <color red="0.87058823529411766" green="0.87058823529411766" blue="0.87058823529411766" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Labels">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Labels Blancas">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

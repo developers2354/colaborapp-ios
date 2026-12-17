@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-book.ttf">
+            <string>Circular-Book</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="CalculatorDataDetailCell" id="KGk-i7-Jjw" customClass="CalculatorDataDetailTableViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="80"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="80"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Fondo de Ahorro" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Xyt-DV-slf">
+                        <rect key="frame" x="20" y="31" width="106" height="18"/>
+                        <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="14"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="$200 MXN" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Y1B-Gf-9qj">
+                        <rect key="frame" x="231" y="31" width="69" height="18"/>
+                        <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="14"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <button hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ZNo-pQ-nL4">
+                        <rect key="frame" x="129" y="29" width="20" height="22"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="22" id="OKa-Uw-reb"/>
+                            <constraint firstAttribute="width" constant="20" id="n11-8W-Pgc"/>
+                        </constraints>
+                        <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                        <state key="normal" image="iconInfo"/>
+                        <connections>
+                            <action selector="toolTipAction:" destination="KGk-i7-Jjw" eventType="touchUpInside" id="CbX-jt-APP"/>
+                        </connections>
+                    </button>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gCt-HA-OTS">
+                        <rect key="frame" x="14" y="79" width="292" height="1"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="1" id="nWJ-dn-SNM"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <color key="backgroundColor" red="0.93725490196078431" green="0.93725490196078431" blue="0.93725490196078431" alpha="1" colorSpace="calibratedRGB"/>
+                <constraints>
+                    <constraint firstItem="Xyt-DV-slf" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="2eA-SL-rbl"/>
+                    <constraint firstAttribute="bottom" secondItem="gCt-HA-OTS" secondAttribute="bottom" id="6cb-Jm-cLQ"/>
+                    <constraint firstItem="ZNo-pQ-nL4" firstAttribute="leading" secondItem="Xyt-DV-slf" secondAttribute="trailing" constant="3" id="8y9-qG-ii8"/>
+                    <constraint firstItem="gCt-HA-OTS" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="14" id="E5v-e5-pRb"/>
+                    <constraint firstAttribute="trailing" secondItem="gCt-HA-OTS" secondAttribute="trailing" constant="14" id="PV1-10-2in"/>
+                    <constraint firstItem="ZNo-pQ-nL4" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="ha7-zZ-UHx"/>
+                    <constraint firstItem="Y1B-Gf-9qj" firstAttribute="centerY" secondItem="H2p-sc-9uM" secondAttribute="centerY" id="hpA-dg-A5x"/>
+                    <constraint firstItem="Xyt-DV-slf" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="20" id="kfL-aI-Hsu"/>
+                    <constraint firstAttribute="trailing" secondItem="Y1B-Gf-9qj" secondAttribute="trailing" constant="20" id="zYS-4N-wuO"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <connections>
+                <outlet property="ammountLabel" destination="Y1B-Gf-9qj" id="elN-lC-dsV"/>
+                <outlet property="lineBackGroundView" destination="gCt-HA-OTS" id="q1e-tm-Neb"/>
+                <outlet property="titleLabel" destination="Xyt-DV-slf" id="0th-1g-h10"/>
+                <outlet property="toolTipButton" destination="ZNo-pQ-nL4" id="HT9-bd-yY6"/>
+            </connections>
+            <point key="canvasLocation" x="139" y="42"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="iconInfo" width="20" height="20"/>
+    </resources>
+</document>

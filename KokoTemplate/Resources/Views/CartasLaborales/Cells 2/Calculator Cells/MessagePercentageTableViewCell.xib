@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21679"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-bold.ttf">
+            <string>Circular-Bold</string>
+        </array>
+        <array key="lineto-circular-pro-book.ttf">
+            <string>Circular-Book</string>
+        </array>
+        <array key="lineto-circular-pro-medium.ttf">
+            <string>Circular-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="MessagePercentageCell" id="KGk-i7-Jjw" customClass="MessagePercentageTableViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="372"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="372"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="yGW-9F-W50">
+                        <rect key="frame" x="0.0" y="0.0" width="320" height="372"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Xk2-eE-K3T">
+                                <rect key="frame" x="11" y="20" width="298" height="163"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="ZDA-pL-B3k">
+                                        <rect key="frame" x="16" y="75" width="266" height="72"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="40%" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="a5a-MK-X9R">
+                                                <rect key="frame" x="41" y="20" width="53.666666666666657" height="33"/>
+                                                <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="26"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="de tu sueldo al momento del retiro." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eda-2O-8Th">
+                                                <rect key="frame" x="107" y="18" width="139" height="37"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="139" id="A5q-fK-5r5"/>
+                                                    <constraint firstAttribute="height" constant="37" id="SQL-0Z-xw9"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" name="Circular-Medium" family="Circular" pointSize="14"/>
+                                                <color key="textColor" red="0.039215686270000001" green="0.34901960780000002" blue="0.61176470589999998" alpha="1" colorSpace="calibratedRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstItem="eda-2O-8Th" firstAttribute="leading" secondItem="a5a-MK-X9R" secondAttribute="trailing" constant="12.333333333333343" id="5YJ-El-S5c"/>
+                                            <constraint firstItem="eda-2O-8Th" firstAttribute="top" secondItem="ZDA-pL-B3k" secondAttribute="top" constant="18" id="N7U-4r-4sR"/>
+                                            <constraint firstAttribute="trailing" secondItem="eda-2O-8Th" secondAttribute="trailing" constant="20" id="XE4-9h-ICl"/>
+                                            <constraint firstAttribute="height" constant="72" id="dXs-zb-Xgl"/>
+                                            <constraint firstItem="a5a-MK-X9R" firstAttribute="top" secondItem="ZDA-pL-B3k" secondAttribute="top" constant="20" id="pr2-Sf-Wsg"/>
+                                        </constraints>
+                                    </view>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Si eliges recibirlo a través de una institución financiera, tus pagos mensuales pueden ser aproximadamente de:" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="S9X-en-JWH">
+                                        <rect key="frame" x="16" y="16" width="266" height="49"/>
+                                        <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="12"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" red="0.93725490196078431" green="0.93725490196078431" blue="0.93725490196078431" alpha="1" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstAttribute="trailing" secondItem="S9X-en-JWH" secondAttribute="trailing" constant="16" id="1oC-Wa-Vqq"/>
+                                    <constraint firstItem="S9X-en-JWH" firstAttribute="leading" secondItem="Xk2-eE-K3T" secondAttribute="leading" constant="16" id="JDo-FU-5kh"/>
+                                    <constraint firstItem="ZDA-pL-B3k" firstAttribute="leading" secondItem="Xk2-eE-K3T" secondAttribute="leading" constant="16" id="gua-me-1T8"/>
+                                    <constraint firstAttribute="bottom" secondItem="ZDA-pL-B3k" secondAttribute="bottom" constant="16" id="h5K-ES-wwR"/>
+                                    <constraint firstAttribute="trailing" secondItem="ZDA-pL-B3k" secondAttribute="trailing" constant="16" id="q7e-cK-AGF"/>
+                                    <constraint firstAttribute="height" constant="163" id="sul-yb-fob"/>
+                                    <constraint firstItem="ZDA-pL-B3k" firstAttribute="top" secondItem="S9X-en-JWH" secondAttribute="bottom" constant="10" id="uT6-3e-i14"/>
+                                    <constraint firstItem="S9X-en-JWH" firstAttribute="top" secondItem="Xk2-eE-K3T" secondAttribute="top" constant="16" id="xQH-mN-UEu"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="vnp-yY-iwo">
+                                <rect key="frame" x="11" y="193" width="298" height="160"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="zgI-0v-EAc">
+                                        <rect key="frame" x="16" y="72" width="266" height="72"/>
+                                        <subviews>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="100%" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Oel-Vf-GMC">
+                                                <rect key="frame" x="30.333333333333336" y="20" width="64.666666666666657" height="33"/>
+                                                <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="26"/>
+                                                <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="de tu sueldo al momento del retiro." textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="399-gd-VJm">
+                                                <rect key="frame" x="107" y="18" width="139" height="37"/>
+                                                <constraints>
+                                                    <constraint firstAttribute="width" constant="139" id="M45-EN-iw2"/>
+                                                    <constraint firstAttribute="height" constant="37" id="yL0-Re-Ilo"/>
+                                                </constraints>
+                                                <fontDescription key="fontDescription" name="Circular-Medium" family="Circular" pointSize="14"/>
+                                                <color key="textColor" red="0.039215686270000001" green="0.34901960780000002" blue="0.61176470589999998" alpha="1" colorSpace="calibratedRGB"/>
+                                                <nil key="highlightedColor"/>
+                                            </label>
+                                        </subviews>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                        <constraints>
+                                            <constraint firstItem="Oel-Vf-GMC" firstAttribute="top" secondItem="zgI-0v-EAc" secondAttribute="top" constant="20" id="7sm-6E-h1d"/>
+                                            <constraint firstItem="399-gd-VJm" firstAttribute="leading" secondItem="Oel-Vf-GMC" secondAttribute="trailing" constant="12" id="DfQ-4H-a5U"/>
+                                            <constraint firstItem="399-gd-VJm" firstAttribute="top" secondItem="zgI-0v-EAc" secondAttribute="top" constant="18" id="J4d-2U-tbh"/>
+                                            <constraint firstAttribute="height" constant="72" id="mRw-vb-zdV"/>
+                                            <constraint firstAttribute="trailing" secondItem="399-gd-VJm" secondAttribute="trailing" constant="20" id="wgV-Az-tVM"/>
+                                        </constraints>
+                                    </view>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Adicionalmente, el gobierno o Afore con base a la ley que te corresponda, te aportarán el equivalente a:" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="5mH-fj-Ztp">
+                                        <rect key="frame" x="15" y="16" width="268" height="46"/>
+                                        <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="12"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <color key="backgroundColor" red="0.93725490199999995" green="0.93725490199999995" blue="0.93725490199999995" alpha="1" colorSpace="calibratedRGB"/>
+                                <constraints>
+                                    <constraint firstItem="5mH-fj-Ztp" firstAttribute="top" secondItem="vnp-yY-iwo" secondAttribute="top" constant="16" id="3Tg-M7-3V2"/>
+                                    <constraint firstAttribute="trailing" secondItem="zgI-0v-EAc" secondAttribute="trailing" constant="16" id="9uh-OY-9y9"/>
+                                    <constraint firstAttribute="height" constant="160" id="LqW-m0-CuM"/>
+                                    <constraint firstAttribute="bottom" secondItem="zgI-0v-EAc" secondAttribute="bottom" constant="16" id="N7u-xz-a9F"/>
+                                    <constraint firstItem="5mH-fj-Ztp" firstAttribute="leading" secondItem="vnp-yY-iwo" secondAttribute="leading" constant="15" id="Uva-M0-Xec"/>
+                                    <constraint firstItem="zgI-0v-EAc" firstAttribute="top" secondItem="5mH-fj-Ztp" secondAttribute="bottom" constant="10" id="gAg-KG-opC"/>
+                                    <constraint firstItem="zgI-0v-EAc" firstAttribute="leading" secondItem="vnp-yY-iwo" secondAttribute="leading" constant="16" id="r9k-eQ-hIk"/>
+                                    <constraint firstAttribute="trailing" secondItem="5mH-fj-Ztp" secondAttribute="trailing" constant="15" id="tpJ-Py-Hzv"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="vnp-yY-iwo" firstAttribute="top" secondItem="Xk2-eE-K3T" secondAttribute="bottom" constant="10" id="1Ep-kt-FG4"/>
+                            <constraint firstAttribute="trailing" secondItem="vnp-yY-iwo" secondAttribute="trailing" constant="11" id="2Sn-gt-N7K"/>
+                            <constraint firstItem="Xk2-eE-K3T" firstAttribute="top" secondItem="yGW-9F-W50" secondAttribute="top" constant="20" id="HZL-fC-FCE"/>
+                            <constraint firstAttribute="trailing" secondItem="Xk2-eE-K3T" secondAttribute="trailing" constant="11" id="JFW-YX-6kf"/>
+                            <constraint firstItem="vnp-yY-iwo" firstAttribute="leading" secondItem="yGW-9F-W50" secondAttribute="leading" constant="11" id="aJa-D7-rTE"/>
+                            <constraint firstItem="Xk2-eE-K3T" firstAttribute="leading" secondItem="yGW-9F-W50" secondAttribute="leading" constant="11" id="cZV-Y6-cuh"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="yGW-9F-W50" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" id="Xq0-gE-ufz"/>
+                    <constraint firstAttribute="trailing" secondItem="yGW-9F-W50" secondAttribute="trailing" id="b7k-mp-7Q2"/>
+                    <constraint firstItem="yGW-9F-W50" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" id="rge-lx-cOH"/>
+                    <constraint firstAttribute="bottom" secondItem="yGW-9F-W50" secondAttribute="bottom" id="zXC-Zf-rsv"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <connections>
+                <outlet property="firstContentView" destination="Xk2-eE-K3T" id="sbV-qE-3AI"/>
+                <outlet property="firstPercentageLabel" destination="a5a-MK-X9R" id="J8x-FK-LdX"/>
+                <outlet property="heightFirstViewConstraint" destination="sul-yb-fob" id="kng-zl-e4n"/>
+                <outlet property="heightSecondViewConstraint" destination="LqW-m0-CuM" id="Svu-hX-Gb9"/>
+                <outlet property="mainContentView" destination="H2p-sc-9uM" id="wiY-Rn-0pB"/>
+                <outlet property="secondContentView" destination="vnp-yY-iwo" id="fPh-vy-Wep"/>
+                <outlet property="secondPercentajeLabel" destination="Oel-Vf-GMC" id="8Ph-d5-IrX"/>
+            </connections>
+            <point key="canvasLocation" x="138.93129770992365" y="41.549295774647888"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

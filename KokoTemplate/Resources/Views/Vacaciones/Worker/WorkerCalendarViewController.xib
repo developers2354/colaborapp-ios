@@ -1,0 +1,390 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-bold.ttf">
+            <string>Circular-Bold</string>
+        </array>
+        <array key="lineto-circular-pro-book.ttf">
+            <string>Circular-Book</string>
+        </array>
+        <array key="lineto-circular-pro-medium.ttf">
+            <string>Circular-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="WorkerCalendarViewController">
+            <connections>
+                <outlet property="CalendarMainView" destination="lIw-FZ-aVo" id="Mf5-y8-BFJ"/>
+                <outlet property="calendar" destination="zw7-h0-u0W" id="JZ9-2E-QQI"/>
+                <outlet property="cancelConfigDaysButton" destination="woj-wg-V3f" id="hig-B9-UMB"/>
+                <outlet property="cancelMainButton" destination="Tcg-Qb-yaO" id="nQW-CG-cmJ"/>
+                <outlet property="configButton" destination="s5O-rL-adk" id="rDG-Qx-T3h"/>
+                <outlet property="configDaysTableView" destination="S5K-oo-7bC" id="iuc-g5-JkE"/>
+                <outlet property="configDaysView" destination="hhq-uG-wUM" id="taC-Oy-hT4"/>
+                <outlet property="contentViewHeight" destination="BiU-IG-3T5" id="dCD-dO-8Gj"/>
+                <outlet property="contentViewSelectedDays" destination="bR3-ZB-CKr" id="lUg-MB-J4T"/>
+                <outlet property="fontMediumLabel" destination="VR3-5g-AU9" id="fM0-x6-vP4"/>
+                <outlet property="holidaysLabel" destination="kR2-Q9-9Bs" id="NB5-vt-QtM"/>
+                <outlet property="instructionLabel" destination="Pvv-pH-nbR" id="r3u-yk-rEB"/>
+                <outlet property="okConfigDaysButton" destination="iMF-ln-Gfm" id="2IJ-S6-btE"/>
+                <outlet property="okMainButton" destination="3VV-hC-a86" id="hZw-Fw-6Ne"/>
+                <outlet property="selectConfigDaysLabel" destination="htT-1f-bWr" id="70Y-uP-PJz"/>
+                <outlet property="selectHolidayLabel" destination="Y7o-J3-ZRu" id="PCa-R9-Yyt"/>
+                <outlet property="selectedDayConfigTitleLabel" destination="12x-dg-N8l" id="u4R-GG-zTt"/>
+                <outlet property="selectedDayTitleLabel" destination="ZEQ-EP-Afi" id="Ry8-kx-wP7"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view alpha="0.59999999999999998" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="u5t-4K-pFK">
+                    <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                    <subviews>
+                        <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" id="VR3-5g-AU9">
+                            <rect key="frame" x="0.0" y="0.0" width="31" height="16"/>
+                            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            <fontDescription key="fontDescription" name="Circular-Medium" family="Circular" pointSize="12"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" name="Background body"/>
+                </view>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="lIw-FZ-aVo">
+                    <rect key="frame" x="18" y="56" width="339" height="585"/>
+                    <subviews>
+                        <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Xfm-1O-0D5">
+                            <rect key="frame" x="0.0" y="133" width="339" height="452"/>
+                            <subviews>
+                                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="zw7-h0-u0W" customClass="FSCalendar">
+                                    <rect key="frame" x="0.0" y="0.0" width="339" height="326"/>
+                                    <color key="backgroundColor" name="Background body"/>
+                                    <color key="tintColor" name="Labels_primary_blue_white"/>
+                                    <userDefinedRuntimeAttributes>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="placeholderType">
+                                            <integer key="value" value="0"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="firstWeekday">
+                                            <integer key="value" value="1"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="headerHeight">
+                                            <real key="value" value="-1"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="titleTextSize">
+                                            <real key="value" value="12"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="headerTitleTextSize">
+                                            <real key="value" value="14"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="number" keyPath="weekdayTextSize">
+                                            <real key="value" value="12"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="weekdayTextColor">
+                                            <color key="value" red="0.60784313729999995" green="0.60784313729999995" blue="0.60784313729999995" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="headerTitleColor">
+                                            <color key="value" name="Labels"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="titleDefaultColor">
+                                            <color key="value" name="Labels"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="selectionColor">
+                                            <color key="value" name="Primary"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="todaySelectionColor">
+                                            <color key="value" name="Labels"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="boolean" keyPath="allowsMultipleSelection" value="YES"/>
+                                        <userDefinedRuntimeAttribute type="boolean" keyPath="allowsSelection" value="YES"/>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="titleSelectionColor">
+                                            <color key="value" name="Labels Blancas"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="titleTodayColor">
+                                            <color key="value" systemColor="labelColor"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="titlePlaceholderColor">
+                                            <color key="value" systemColor="labelColor"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="titleWeekendColor">
+                                            <color key="value" systemColor="labelColor"/>
+                                        </userDefinedRuntimeAttribute>
+                                        <userDefinedRuntimeAttribute type="color" keyPath="todayColor">
+                                            <color key="value" systemColor="labelColor"/>
+                                        </userDefinedRuntimeAttribute>
+                                    </userDefinedRuntimeAttributes>
+                                </view>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="3VV-hC-a86">
+                                    <rect key="frame" x="184.5" y="387" width="138.5" height="48"/>
+                                    <color key="backgroundColor" name="Primary"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="48" id="J2X-Vh-rfQ"/>
+                                    </constraints>
+                                    <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="16"/>
+                                    <state key="normal" title="Aceptar">
+                                        <color key="titleColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    </state>
+                                    <connections>
+                                        <action selector="okMainAction:" destination="-1" eventType="touchUpInside" id="pZh-15-TgE"/>
+                                    </connections>
+                                </button>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Tcg-Qb-yaO">
+                                    <rect key="frame" x="16" y="387" width="138.5" height="48"/>
+                                    <color key="backgroundColor" name="Primary"/>
+                                    <constraints>
+                                        <constraint firstAttribute="height" constant="48" id="1Kn-U5-oKI"/>
+                                    </constraints>
+                                    <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="16"/>
+                                    <state key="normal" title="Rechazar">
+                                        <color key="titleColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                                    </state>
+                                    <connections>
+                                        <action selector="cancelMainAction:" destination="-1" eventType="touchUpInside" id="mMV-ho-tEp"/>
+                                    </connections>
+                                </button>
+                                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="s5O-rL-adk">
+                                    <rect key="frame" x="154.5" y="333" width="30" height="30"/>
+                                    <fontDescription key="fontDescription" name="Circular-Medium" family="Circular" pointSize="14"/>
+                                    <state key="normal">
+                                        <color key="titleColor" name="Labels"/>
+                                    </state>
+                                    <connections>
+                                        <action selector="configAction:" destination="-1" eventType="touchUpInside" id="7wS-Nx-rxH"/>
+                                    </connections>
+                                </button>
+                            </subviews>
+                            <color key="backgroundColor" name="Background body"/>
+                            <constraints>
+                                <constraint firstItem="zw7-h0-u0W" firstAttribute="top" secondItem="Xfm-1O-0D5" secondAttribute="top" id="4M3-Vx-Qfx"/>
+                                <constraint firstItem="Tcg-Qb-yaO" firstAttribute="top" secondItem="s5O-rL-adk" secondAttribute="bottom" constant="24" id="9OU-gB-Aqp"/>
+                                <constraint firstAttribute="bottom" secondItem="Tcg-Qb-yaO" secondAttribute="bottom" constant="17" id="GvL-Nl-lNZ"/>
+                                <constraint firstItem="3VV-hC-a86" firstAttribute="leading" secondItem="Tcg-Qb-yaO" secondAttribute="trailing" constant="30" id="QHv-NM-X76"/>
+                                <constraint firstAttribute="bottom" secondItem="zw7-h0-u0W" secondAttribute="bottom" constant="126" id="WgM-nu-Ndo"/>
+                                <constraint firstItem="zw7-h0-u0W" firstAttribute="leading" secondItem="Xfm-1O-0D5" secondAttribute="leading" id="fwZ-Ux-W9Q"/>
+                                <constraint firstAttribute="trailing" secondItem="3VV-hC-a86" secondAttribute="trailing" constant="16" id="gf1-UP-pdh"/>
+                                <constraint firstAttribute="bottom" secondItem="3VV-hC-a86" secondAttribute="bottom" constant="17" id="hl5-1o-G3o"/>
+                                <constraint firstItem="Tcg-Qb-yaO" firstAttribute="leading" secondItem="Xfm-1O-0D5" secondAttribute="leading" constant="16" id="iMw-va-HGG"/>
+                                <constraint firstAttribute="trailing" secondItem="zw7-h0-u0W" secondAttribute="trailing" id="lMX-6w-18o"/>
+                                <constraint firstItem="Tcg-Qb-yaO" firstAttribute="width" secondItem="3VV-hC-a86" secondAttribute="width" id="pPm-q9-cp1"/>
+                                <constraint firstItem="s5O-rL-adk" firstAttribute="centerX" secondItem="Xfm-1O-0D5" secondAttribute="centerX" id="qIm-eW-jVk"/>
+                            </constraints>
+                        </view>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Marca los días o medios días en el calendario sin días de descanso" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="5" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Pvv-pH-nbR">
+                            <rect key="frame" x="15" y="14" width="242" height="40"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="40" id="vTn-8S-scW"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="14"/>
+                            <color key="textColor" red="0.99607843139999996" green="0.86666666670000003" blue="0.19215686269999999" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Vacaciones por autorizar" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="VGS-rX-o9M">
+                            <rect key="frame" x="16" y="72" width="155" height="18"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="18" id="PBf-MS-2eI"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="14"/>
+                            <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="116 días" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="kR2-Q9-9Bs">
+                            <rect key="frame" x="251" y="72" width="72" height="18"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="18" id="2j9-1C-ocv"/>
+                                <constraint firstAttribute="width" constant="72" id="5Vd-HR-geO"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="14"/>
+                            <color key="textColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Vacaciones agendadas" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ZEQ-EP-Afi">
+                            <rect key="frame" x="16" y="88" width="143" height="18"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="18" id="cGi-Th-Th4"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="14"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="123 días" textAlignment="right" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Y7o-J3-ZRu">
+                            <rect key="frame" x="223" y="88" width="100" height="18"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="18" id="ia9-ms-JN7"/>
+                                <constraint firstAttribute="width" constant="100" id="q2B-Ef-8Zn"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="14"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" name="Primary"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="kR2-Q9-9Bs" secondAttribute="trailing" constant="16" id="3Qr-ph-2t8"/>
+                        <constraint firstItem="Pvv-pH-nbR" firstAttribute="leading" secondItem="lIw-FZ-aVo" secondAttribute="leading" constant="15" id="4rs-kh-e34"/>
+                        <constraint firstAttribute="bottom" secondItem="Xfm-1O-0D5" secondAttribute="bottom" id="5iF-MU-cpl"/>
+                        <constraint firstAttribute="trailing" secondItem="Y7o-J3-ZRu" secondAttribute="trailing" constant="16" id="Fst-Xm-7eR"/>
+                        <constraint firstItem="Pvv-pH-nbR" firstAttribute="top" secondItem="lIw-FZ-aVo" secondAttribute="top" constant="14" id="KJb-xZ-4Ex"/>
+                        <constraint firstAttribute="trailing" secondItem="Pvv-pH-nbR" secondAttribute="trailing" constant="82" id="LQI-q7-eUJ"/>
+                        <constraint firstAttribute="trailing" secondItem="Xfm-1O-0D5" secondAttribute="trailing" id="Q5d-qw-EK5"/>
+                        <constraint firstItem="Xfm-1O-0D5" firstAttribute="top" secondItem="kR2-Q9-9Bs" secondAttribute="bottom" constant="43" id="WtA-8g-Bm3"/>
+                        <constraint firstItem="Xfm-1O-0D5" firstAttribute="top" secondItem="ZEQ-EP-Afi" secondAttribute="bottom" constant="27" id="cPY-vc-kzo"/>
+                        <constraint firstItem="Xfm-1O-0D5" firstAttribute="leading" secondItem="lIw-FZ-aVo" secondAttribute="leading" id="gu6-hj-Ugf"/>
+                        <constraint firstItem="Xfm-1O-0D5" firstAttribute="top" secondItem="lIw-FZ-aVo" secondAttribute="top" constant="133" id="iMN-CQ-4Qs"/>
+                        <constraint firstItem="VGS-rX-o9M" firstAttribute="leading" secondItem="lIw-FZ-aVo" secondAttribute="leading" constant="16" id="mgT-Ih-qL4"/>
+                        <constraint firstItem="Xfm-1O-0D5" firstAttribute="top" secondItem="Y7o-J3-ZRu" secondAttribute="bottom" constant="27" id="nya-jw-bFk"/>
+                        <constraint firstItem="VGS-rX-o9M" firstAttribute="top" secondItem="Pvv-pH-nbR" secondAttribute="bottom" constant="18" id="pfb-6Y-5mJ"/>
+                        <constraint firstItem="ZEQ-EP-Afi" firstAttribute="leading" secondItem="lIw-FZ-aVo" secondAttribute="leading" constant="16" id="sxu-GH-f9Z"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="Q5M-cg-NOt"/>
+            <color key="backgroundColor" name="Background body"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="u5t-4K-pFK" secondAttribute="bottom" id="1n6-TG-Xhv"/>
+                <constraint firstItem="u5t-4K-pFK" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" id="4EY-P0-yGA"/>
+                <constraint firstItem="u5t-4K-pFK" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" id="7Vu-UT-shd"/>
+                <constraint firstItem="u5t-4K-pFK" firstAttribute="trailing" secondItem="Q5M-cg-NOt" secondAttribute="trailing" id="HEL-LR-nY2"/>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="trailing" secondItem="lIw-FZ-aVo" secondAttribute="trailing" constant="18" id="Pxf-Pv-Pow"/>
+                <constraint firstAttribute="bottom" secondItem="lIw-FZ-aVo" secondAttribute="bottom" constant="26" id="Trr-07-mL3"/>
+                <constraint firstItem="lIw-FZ-aVo" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" constant="56" id="aBK-nn-k4H"/>
+                <constraint firstItem="lIw-FZ-aVo" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" constant="18" id="fkD-Fl-5G3"/>
+            </constraints>
+            <point key="canvasLocation" x="140" y="152.47376311844079"/>
+        </view>
+        <view contentMode="scaleToFill" id="hhq-uG-wUM">
+            <rect key="frame" x="0.0" y="0.0" width="339" height="585"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="bR3-ZB-CKr">
+                    <rect key="frame" x="0.0" y="91" width="339" height="494"/>
+                    <subviews>
+                        <tableView clipsSubviews="YES" contentMode="scaleToFill" alwaysBounceVertical="YES" style="plain" separatorStyle="default" rowHeight="-1" estimatedRowHeight="-1" sectionHeaderHeight="28" sectionFooterHeight="28" translatesAutoresizingMaskIntoConstraints="NO" id="S5K-oo-7bC">
+                            <rect key="frame" x="24" y="21" width="291" height="375"/>
+                            <color key="backgroundColor" name="Table_secundaryBackGroud"/>
+                            <color key="sectionIndexBackgroundColor" name="Background body"/>
+                        </tableView>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="iMF-ln-Gfm">
+                            <rect key="frame" x="184.5" y="434" width="130.5" height="40"/>
+                            <color key="backgroundColor" name="Primary"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="40" id="bk7-B9-07s"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="16"/>
+                            <state key="normal" title="Aceptar">
+                                <color key="titleColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </state>
+                            <connections>
+                                <action selector="okConfigAction:" destination="-1" eventType="touchUpInside" id="CmO-pr-wCT"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="woj-wg-V3f">
+                            <rect key="frame" x="24" y="434" width="130.5" height="40"/>
+                            <color key="backgroundColor" name="Primary"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="40" id="NEI-Jj-E2k"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="16"/>
+                            <state key="normal" title="Cancelar">
+                                <color key="titleColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </state>
+                            <connections>
+                                <action selector="cancelConfigAction:" destination="-1" eventType="touchUpInside" id="xfC-Du-6hQ"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" name="Table_secundaryBackGroud"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="S5K-oo-7bC" secondAttribute="trailing" constant="24" id="16K-fL-3tv"/>
+                        <constraint firstItem="woj-wg-V3f" firstAttribute="width" secondItem="iMF-ln-Gfm" secondAttribute="width" id="1pC-3d-tvm"/>
+                        <constraint firstItem="S5K-oo-7bC" firstAttribute="top" secondItem="bR3-ZB-CKr" secondAttribute="top" constant="21" id="7Gt-mg-mXh"/>
+                        <constraint firstAttribute="height" constant="494" id="BiU-IG-3T5"/>
+                        <constraint firstItem="woj-wg-V3f" firstAttribute="leading" secondItem="bR3-ZB-CKr" secondAttribute="leading" constant="24" id="Oz3-zf-LEa"/>
+                        <constraint firstAttribute="bottom" secondItem="woj-wg-V3f" secondAttribute="bottom" constant="20" id="Saa-Jl-FA5"/>
+                        <constraint firstItem="iMF-ln-Gfm" firstAttribute="leading" secondItem="woj-wg-V3f" secondAttribute="trailing" constant="30" id="WZD-Ig-Qol"/>
+                        <constraint firstItem="S5K-oo-7bC" firstAttribute="leading" secondItem="bR3-ZB-CKr" secondAttribute="leading" constant="24" id="heo-k0-hOE"/>
+                        <constraint firstAttribute="bottom" secondItem="iMF-ln-Gfm" secondAttribute="bottom" constant="20" id="qab-4V-zLx"/>
+                        <constraint firstAttribute="bottom" secondItem="S5K-oo-7bC" secondAttribute="bottom" constant="98" id="v4m-pJ-JLB"/>
+                        <constraint firstAttribute="trailing" secondItem="iMF-ln-Gfm" secondAttribute="trailing" constant="24" id="yvL-Mn-5AA"/>
+                    </constraints>
+                </view>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Configura tus días" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nov-vs-bqa">
+                    <rect key="frame" x="20" y="28" width="299" height="16"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="16" id="xss-um-cT8"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="13"/>
+                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Días seleccionados" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="12x-dg-N8l">
+                    <rect key="frame" x="20" y="53" width="191" height="28"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="28" id="lDh-V0-VTd"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Circular-Medium" family="Circular" pointSize="22"/>
+                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="911.5 días" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="htT-1f-bWr">
+                    <rect key="frame" x="229" y="53" width="94" height="28"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="28" id="2HO-HU-VCM"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Circular-Medium" family="Circular" pointSize="22"/>
+                    <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <nil key="highlightedColor"/>
+                </label>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="4fe-cH-veq"/>
+            <color key="backgroundColor" name="Primary"/>
+            <constraints>
+                <constraint firstItem="nov-vs-bqa" firstAttribute="top" secondItem="4fe-cH-veq" secondAttribute="top" constant="8" id="1Na-3E-ebm"/>
+                <constraint firstItem="nov-vs-bqa" firstAttribute="leading" secondItem="4fe-cH-veq" secondAttribute="leading" constant="20" id="1iT-g8-G0d"/>
+                <constraint firstItem="bR3-ZB-CKr" firstAttribute="leading" secondItem="4fe-cH-veq" secondAttribute="leading" id="AmB-vB-bzo"/>
+                <constraint firstItem="bR3-ZB-CKr" firstAttribute="bottom" secondItem="4fe-cH-veq" secondAttribute="bottom" id="CiB-dE-RjC"/>
+                <constraint firstItem="4fe-cH-veq" firstAttribute="trailing" secondItem="nov-vs-bqa" secondAttribute="trailing" constant="20" id="X29-td-PAe"/>
+                <constraint firstItem="4fe-cH-veq" firstAttribute="trailing" secondItem="htT-1f-bWr" secondAttribute="trailing" constant="16" id="ZLZ-sh-5VA"/>
+                <constraint firstItem="htT-1f-bWr" firstAttribute="top" secondItem="nov-vs-bqa" secondAttribute="bottom" constant="9" id="axh-Vs-Goq"/>
+                <constraint firstItem="12x-dg-N8l" firstAttribute="top" secondItem="nov-vs-bqa" secondAttribute="bottom" constant="9" id="kpA-0g-Knc"/>
+                <constraint firstItem="12x-dg-N8l" firstAttribute="leading" secondItem="4fe-cH-veq" secondAttribute="leading" constant="20" id="oI3-Qg-wS3"/>
+                <constraint firstItem="bR3-ZB-CKr" firstAttribute="trailing" secondItem="4fe-cH-veq" secondAttribute="trailing" id="rKY-x5-RKk"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="823" y="184"/>
+        </view>
+    </objects>
+    <resources>
+        <namedColor name="Background body">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Labels">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Labels Blancas">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Primary">
+            <color red="0.10980392156862745" green="0.25882352941176473" blue="0.90980392156862744" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Table_secundaryBackGroud">
+            <color red="0.97724741697311401" green="0.97724741697311401" blue="0.9860808253288269" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <namedColor name="Labels_primary_blue_white">
+            <color red="0.10980392156862745" green="0.25882352941176473" blue="0.90980392156862744" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

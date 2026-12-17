@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-book.ttf">
+            <string>Circular-Book</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="TicketAlertViewController">
+            <connections>
+                <outlet property="cFLabel" destination="03z-Fy-uYm" id="PQT-rf-RoU"/>
+                <outlet property="cfvlbl" destination="gu7-Q3-NIr" id="xid-eQ-0f5"/>
+                <outlet property="mainContentView" destination="KGM-Ta-7hW" id="8y5-TY-ACA"/>
+                <outlet property="mainTitleLabel" destination="Q5K-WC-bNZ" id="cgC-Cj-Ksf"/>
+                <outlet property="okButton" destination="IC7-2l-q8o" id="ND1-iK-Xq5"/>
+                <outlet property="savingsFolioLabel" destination="Wuq-dN-3qR" id="Uif-en-zYP"/>
+                <outlet property="savingsFolioValueLabel" destination="wPJ-Sk-frY" id="K9p-JN-hwk"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view alpha="0.55000000000000004" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Vyr-Ai-KUC">
+                    <rect key="frame" x="0.0" y="0.0" width="414" height="896"/>
+                    <color key="backgroundColor" name="Background body"/>
+                </view>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="KGM-Ta-7hW">
+                    <rect key="frame" x="57" y="219.5" width="300" height="457"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="IC7-2l-q8o">
+                            <rect key="frame" x="84.5" y="395" width="131" height="38"/>
+                            <color key="backgroundColor" name="Labels Blancas"/>
+                            <constraints>
+                                <constraint firstAttribute="width" constant="131" id="P5L-xM-a39"/>
+                                <constraint firstAttribute="height" constant="38" id="PnS-6r-RcS"/>
+                            </constraints>
+                            <color key="tintColor" red="0.0" green="0.396078431372549" blue="0.69803921568627447" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            <state key="normal" title="Button"/>
+                            <buttonConfiguration key="configuration" style="plain">
+                                <attributedString key="attributedTitle">
+                                    <fragment content="Aceptar">
+                                        <attributes>
+                                            <font key="NSFont" metaFont="system" size="16"/>
+                                        </attributes>
+                                    </fragment>
+                                </attributedString>
+                            </buttonConfiguration>
+                            <connections>
+                                <action selector="okAction:" destination="-1" eventType="touchUpInside" id="HLT-3R-1Gj"/>
+                            </connections>
+                        </button>
+                        <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="icnEnviado" translatesAutoresizingMaskIntoConstraints="NO" id="gxf-cO-DMv">
+                            <rect key="frame" x="108" y="14" width="84" height="84"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="84" id="8q0-E2-KQX"/>
+                                <constraint firstAttribute="width" constant="84" id="Udl-EO-8qM"/>
+                            </constraints>
+                        </imageView>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Tu retiro fue realizado con exito" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Q5K-WC-bNZ">
+                            <rect key="frame" x="54" y="118" width="192" height="48.5"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="48.5" id="Ssi-cK-2Cv"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="18"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Folio de margen de credito:" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="03z-Fy-uYm">
+                            <rect key="frame" x="20" y="176.5" width="260" height="25"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="25" id="RQN-IH-y3z"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="16"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="00000000000122130" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="gu7-Q3-NIr">
+                            <rect key="frame" x="20" y="201.5" width="260" height="25"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="25" id="qLM-zy-TMu"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="16"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Folio de ahorro adicional:" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Wuq-dN-3qR">
+                            <rect key="frame" x="20" y="246.5" width="260" height="25"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="25" id="EBv-Ff-CgB"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="16"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <label hidden="YES" opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="00000000000122130" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="wPJ-Sk-frY">
+                            <rect key="frame" x="20" y="271.5" width="260" height="25"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="25" id="Tfd-RE-8bh"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="16"/>
+                            <color key="textColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <color key="backgroundColor" name="Alert_Backgroud_duo"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="wPJ-Sk-frY" secondAttribute="trailing" constant="20" id="0SK-Og-8k9"/>
+                        <constraint firstItem="Wuq-dN-3qR" firstAttribute="top" secondItem="gu7-Q3-NIr" secondAttribute="bottom" constant="20" id="0ca-ja-lqv"/>
+                        <constraint firstAttribute="width" constant="300" id="1e0-hF-dtj"/>
+                        <constraint firstItem="gu7-Q3-NIr" firstAttribute="top" secondItem="03z-Fy-uYm" secondAttribute="bottom" id="3qt-rb-RaY"/>
+                        <constraint firstItem="gu7-Q3-NIr" firstAttribute="leading" secondItem="KGM-Ta-7hW" secondAttribute="leading" constant="20" id="Chg-rx-Rjq"/>
+                        <constraint firstAttribute="bottom" secondItem="IC7-2l-q8o" secondAttribute="bottom" constant="24" id="GQe-cf-sG4"/>
+                        <constraint firstAttribute="height" constant="457" id="Nys-La-uph"/>
+                        <constraint firstAttribute="trailing" secondItem="03z-Fy-uYm" secondAttribute="trailing" constant="20" id="SK0-dd-pO4"/>
+                        <constraint firstItem="wPJ-Sk-frY" firstAttribute="leading" secondItem="KGM-Ta-7hW" secondAttribute="leading" constant="20" id="Uc9-kD-Fia"/>
+                        <constraint firstItem="wPJ-Sk-frY" firstAttribute="top" secondItem="Wuq-dN-3qR" secondAttribute="bottom" id="Vki-pH-GT2"/>
+                        <constraint firstItem="Q5K-WC-bNZ" firstAttribute="top" secondItem="gxf-cO-DMv" secondAttribute="bottom" constant="20" id="W66-bD-uJj"/>
+                        <constraint firstItem="03z-Fy-uYm" firstAttribute="leading" secondItem="KGM-Ta-7hW" secondAttribute="leading" constant="20" id="Wqt-Cb-JZP"/>
+                        <constraint firstItem="Q5K-WC-bNZ" firstAttribute="leading" secondItem="KGM-Ta-7hW" secondAttribute="leading" constant="54" id="Zzy-wz-dDi"/>
+                        <constraint firstItem="03z-Fy-uYm" firstAttribute="top" secondItem="Q5K-WC-bNZ" secondAttribute="bottom" constant="10" id="bQJ-Zm-pva"/>
+                        <constraint firstAttribute="trailing" secondItem="Q5K-WC-bNZ" secondAttribute="trailing" constant="54" id="by7-tt-Kef"/>
+                        <constraint firstAttribute="trailing" secondItem="gu7-Q3-NIr" secondAttribute="trailing" constant="20" id="lYv-p9-fYt"/>
+                        <constraint firstItem="gxf-cO-DMv" firstAttribute="top" secondItem="KGM-Ta-7hW" secondAttribute="top" constant="14" id="mlW-SI-JVK"/>
+                        <constraint firstItem="Wuq-dN-3qR" firstAttribute="leading" secondItem="KGM-Ta-7hW" secondAttribute="leading" constant="20" id="pNr-0U-R6h"/>
+                        <constraint firstAttribute="trailing" secondItem="Wuq-dN-3qR" secondAttribute="trailing" constant="20" id="pPu-B3-3fE"/>
+                        <constraint firstItem="IC7-2l-q8o" firstAttribute="centerX" secondItem="KGM-Ta-7hW" secondAttribute="centerX" id="reh-MD-Dfk"/>
+                        <constraint firstItem="gxf-cO-DMv" firstAttribute="centerX" secondItem="KGM-Ta-7hW" secondAttribute="centerX" id="rlw-nb-7nj"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="Q5M-cg-NOt"/>
+            <color key="backgroundColor" name="Background body"/>
+            <constraints>
+                <constraint firstItem="Q5M-cg-NOt" firstAttribute="trailing" secondItem="Vyr-Ai-KUC" secondAttribute="trailing" id="AMS-qA-ThX"/>
+                <constraint firstAttribute="bottom" secondItem="Vyr-Ai-KUC" secondAttribute="bottom" id="MJO-y5-7bj"/>
+                <constraint firstItem="KGM-Ta-7hW" firstAttribute="centerX" secondItem="i5M-Pr-FkT" secondAttribute="centerX" id="mTL-Vb-aTe"/>
+                <constraint firstItem="KGM-Ta-7hW" firstAttribute="centerY" secondItem="i5M-Pr-FkT" secondAttribute="centerY" id="qM9-l0-dft"/>
+                <constraint firstItem="Vyr-Ai-KUC" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" id="y9o-gJ-vCU"/>
+                <constraint firstItem="Vyr-Ai-KUC" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" id="yqS-EC-iJP"/>
+            </constraints>
+            <point key="canvasLocation" x="140.57971014492756" y="140.625"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="icnEnviado" width="124" height="124"/>
+        <namedColor name="Alert_Backgroud_duo">
+            <color red="0.10980392156862745" green="0.25882352941176473" blue="0.90980392156862744" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Background body">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Labels Blancas">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

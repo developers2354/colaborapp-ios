@@ -1,0 +1,15 @@
+{
+  "images" : [
+    {
+      "filename" : "VADUM_reverso sin datos.svg",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  },
+  "properties" : {
+    "preserves-vector-representation" : true
+  }
+}

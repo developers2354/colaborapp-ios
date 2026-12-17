@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21701" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21679"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="TwoFA">
+            <connections>
+                <outlet property="lblFavorView" destination="ngo-UH-xAR" id="Xpu-3j-Ldx"/>
+                <outlet property="lblSegundos" destination="ckW-WE-gAN" id="2ay-jd-XH9"/>
+                <outlet property="otpFile" destination="db3-hN-yvM" id="bOJ-NN-zC2"/>
+                <outlet property="view" destination="iN0-l3-epB" id="IQ8-4q-oQH"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="center" id="iN0-l3-epB">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" insetsLayoutMarginsFromSafeArea="NO" text="Verificación" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="9aQ-pD-VP5">
+                    <rect key="frame" x="141" y="282.66666666666669" width="111" height="27"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="22"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" insetsLayoutMarginsFromSafeArea="NO" text="Favor de ingresar el codigo " textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="3" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ngo-UH-xAR">
+                    <rect key="frame" x="42.666666666666657" y="317.66666666666669" width="307.66666666666674" height="24"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="20"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="center" horizontalHuggingPriority="251" verticalHuggingPriority="251" insetsLayoutMarginsFromSafeArea="NO" text="Segundos: 30" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="ckW-WE-gAN">
+                    <rect key="frame" x="96.666666666666671" y="456" width="199.66666666666663" height="20"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                    <color key="textColor" systemColor="secondaryLabelColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" insetsLayoutMarginsFromSafeArea="NO" text="Este código expirara en:" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="qMU-aH-qp7">
+                    <rect key="frame" x="105.33333333333333" y="425.66666666666669" width="182.33333333333337" height="21"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                    <color key="textColor" systemColor="secondaryLabelColor"/>
+                    <nil key="highlightedColor"/>
+                    <color key="shadowColor" systemColor="separatorColor"/>
+                </label>
+                <button opaque="NO" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ozg-Ng-HX6">
+                    <rect key="frame" x="121" y="501" width="151" height="43"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="43" id="FHK-k2-6lw"/>
+                    </constraints>
+                    <state key="normal" title="Button"/>
+                    <buttonConfiguration key="configuration" style="filled" title="Cancelar"/>
+                    <connections>
+                        <action selector="OnClickCancel:" destination="-1" eventType="touchDown" id="lqd-Ev-vPs"/>
+                    </connections>
+                </button>
+                <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" insetsLayoutMarginsFromSafeArea="NO" contentHorizontalAlignment="center" contentVerticalAlignment="center" borderStyle="roundedRect" textAlignment="center" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="db3-hN-yvM" customClass="OTPTextField">
+                    <rect key="frame" x="39.333333333333343" y="367" width="314.33333333333326" height="45.333333333333314"/>
+                    <color key="textColor" systemColor="linkColor"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="30"/>
+                    <textInputTraits key="textInputTraits"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="count">
+                            <integer key="value" value="6"/>
+                        </userDefinedRuntimeAttribute>
+                        <userDefinedRuntimeAttribute type="number" keyPath="spacing">
+                            <real key="value" value="31"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                    <connections>
+                        <action selector="OnTextChange:" destination="-1" eventType="editingChanged" id="vI9-WT-hgo"/>
+                    </connections>
+                </textField>
+                <imageView userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" insetsLayoutMarginsFromSafeArea="NO" image="Image" translatesAutoresizingMaskIntoConstraints="NO" id="WIe-Lq-uaQ">
+                    <rect key="frame" x="64" y="104" width="264" height="158"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="158" id="uTW-ui-PTt"/>
+                    </constraints>
+                </imageView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="cNq-ef-J3e"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="ozg-Ng-HX6" firstAttribute="centerX" secondItem="db3-hN-yvM" secondAttribute="centerX" id="72p-Ve-zgk"/>
+                <constraint firstItem="qMU-aH-qp7" firstAttribute="top" secondItem="db3-hN-yvM" secondAttribute="bottom" constant="13.333333333333371" id="9ox-4l-G8R"/>
+                <constraint firstItem="ngo-UH-xAR" firstAttribute="top" secondItem="9aQ-pD-VP5" secondAttribute="bottom" constant="8.0000000000000568" id="E8N-qO-uaV"/>
+                <constraint firstItem="ozg-Ng-HX6" firstAttribute="top" secondItem="ckW-WE-gAN" secondAttribute="bottom" constant="25" id="FWR-3a-pjj"/>
+                <constraint firstItem="WIe-Lq-uaQ" firstAttribute="top" secondItem="cNq-ef-J3e" secondAttribute="top" constant="45" id="Hza-OB-PZK"/>
+                <constraint firstItem="cNq-ef-J3e" firstAttribute="trailing" secondItem="ngo-UH-xAR" secondAttribute="trailing" constant="42.666666666666629" id="LVc-xz-SkU"/>
+                <constraint firstItem="ngo-UH-xAR" firstAttribute="centerX" secondItem="db3-hN-yvM" secondAttribute="centerX" id="Luw-wZ-gzk"/>
+                <constraint firstItem="qMU-aH-qp7" firstAttribute="centerX" secondItem="db3-hN-yvM" secondAttribute="centerX" id="TgR-Wo-XcE"/>
+                <constraint firstItem="9aQ-pD-VP5" firstAttribute="centerX" secondItem="ngo-UH-xAR" secondAttribute="centerX" id="VSV-0j-qXz"/>
+                <constraint firstItem="db3-hN-yvM" firstAttribute="top" secondItem="ngo-UH-xAR" secondAttribute="bottom" constant="25.333333333333258" id="Vno-da-YW1"/>
+                <constraint firstItem="qMU-aH-qp7" firstAttribute="centerX" secondItem="ckW-WE-gAN" secondAttribute="centerX" id="Wxs-go-7vO"/>
+                <constraint firstItem="qMU-aH-qp7" firstAttribute="centerX" secondItem="iN0-l3-epB" secondAttribute="centerX" id="XIp-Qw-D4x"/>
+                <constraint firstItem="WIe-Lq-uaQ" firstAttribute="centerX" secondItem="9aQ-pD-VP5" secondAttribute="centerX" id="cBh-2u-dYD"/>
+                <constraint firstItem="qMU-aH-qp7" firstAttribute="leading" secondItem="cNq-ef-J3e" secondAttribute="leading" constant="105.33333333333334" id="dHo-tk-YQi"/>
+                <constraint firstItem="ckW-WE-gAN" firstAttribute="leading" secondItem="cNq-ef-J3e" secondAttribute="leading" constant="96.666666666666643" id="h62-Wc-DFY"/>
+                <constraint firstItem="9aQ-pD-VP5" firstAttribute="top" secondItem="WIe-Lq-uaQ" secondAttribute="bottom" constant="20.666666666666686" id="jLc-dB-BuL"/>
+                <constraint firstItem="WIe-Lq-uaQ" firstAttribute="leading" secondItem="cNq-ef-J3e" secondAttribute="leading" constant="64" id="mVg-pe-qKe"/>
+                <constraint firstItem="ozg-Ng-HX6" firstAttribute="leading" secondItem="cNq-ef-J3e" secondAttribute="leading" constant="121" id="nbW-ek-ylP"/>
+                <constraint firstItem="db3-hN-yvM" firstAttribute="leading" secondItem="cNq-ef-J3e" secondAttribute="leading" constant="39.333333333333343" id="ppf-Um-Mye"/>
+                <constraint firstItem="ckW-WE-gAN" firstAttribute="top" secondItem="qMU-aH-qp7" secondAttribute="bottom" constant="9.3333333333333144" id="pvr-vD-VPM"/>
+            </constraints>
+            <point key="canvasLocation" x="220.61068702290075" y="10.563380281690142"/>
+        </view>
+    </objects>
+    <designables>
+        <designable name="db3-hN-yvM">
+            <size key="intrinsicContentSize" width="35" height="45.666666666666664"/>
+        </designable>
+    </designables>
+    <resources>
+        <image name="Image" width="170.66667175292969" height="170.66667175292969"/>
+        <systemColor name="linkColor">
+            <color red="0.0" green="0.47843137254901963" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="secondaryLabelColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.59999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="separatorColor">
+            <color red="0.23529411764705882" green="0.23529411764705882" blue="0.2627450980392157" alpha="0.28999999999999998" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-book.ttf">
+            <string>Circular-Book</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="IteneraryCell" id="KGk-i7-Jjw" customClass="ItineraryTableViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="CLCL (Culiacán)" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mme-RZ-SfR">
+                        <rect key="frame" x="5" y="6" width="81" height="14"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="14" id="Xda-z9-kIq"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="11"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="20/04/2019" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="azI-ZR-W83">
+                        <rect key="frame" x="5" y="22" width="57" height="14"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="14" id="WJg-Be-6lx"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="11"/>
+                        <color key="textColor" name="Labels"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="20/04/2019" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="UOz-h4-4b4">
+                        <rect key="frame" x="121.5" y="25" width="57" height="14"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="14" id="cHw-2c-JvF"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="11"/>
+                        <color key="textColor" name="Labels"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="icnAutobus" translatesAutoresizingMaskIntoConstraints="NO" id="0eQ-OM-o6B">
+                        <rect key="frame" x="284" y="1" width="24" height="24"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="24" id="LU5-Ep-jPZ"/>
+                            <constraint firstAttribute="width" constant="24" id="xxa-u2-ezL"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="99" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="TtJ-Hz-iFD">
+                        <rect key="frame" x="290" y="25" width="13" height="14"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="14" id="S4K-iR-NWB"/>
+                            <constraint firstAttribute="width" constant="13" id="bq9-Pk-qgE"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="11"/>
+                        <color key="textColor" name="Labels"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="MNTY (Monterrey)" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="DhA-4J-f5k">
+                        <rect key="frame" x="88" y="8" width="94.5" height="14"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="14" id="E9e-Ut-aMz"/>
+                        </constraints>
+                        <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="11"/>
+                        <nil key="textColor"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <color key="backgroundColor" name="Background body"/>
+                <constraints>
+                    <constraint firstItem="azI-ZR-W83" firstAttribute="top" secondItem="mme-RZ-SfR" secondAttribute="bottom" constant="2" id="6bA-ta-KJA"/>
+                    <constraint firstItem="azI-ZR-W83" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="5" id="C2T-gf-ReG"/>
+                    <constraint firstAttribute="trailing" secondItem="0eQ-OM-o6B" secondAttribute="trailing" constant="12" id="Fcb-h2-DLM"/>
+                    <constraint firstItem="DhA-4J-f5k" firstAttribute="centerX" secondItem="H2p-sc-9uM" secondAttribute="centerX" constant="-25" id="JxA-ma-hqB"/>
+                    <constraint firstItem="DhA-4J-f5k" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="8" id="Mkn-Ff-0Mp"/>
+                    <constraint firstItem="TtJ-Hz-iFD" firstAttribute="top" secondItem="0eQ-OM-o6B" secondAttribute="bottom" id="NbW-ou-Qtm"/>
+                    <constraint firstItem="mme-RZ-SfR" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="5" id="YSK-Mb-EDm"/>
+                    <constraint firstItem="mme-RZ-SfR" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="6" id="ieI-dt-Voj"/>
+                    <constraint firstAttribute="trailing" secondItem="TtJ-Hz-iFD" secondAttribute="trailing" constant="17" id="t4w-li-cBR"/>
+                    <constraint firstItem="UOz-h4-4b4" firstAttribute="top" secondItem="DhA-4J-f5k" secondAttribute="bottom" constant="3" id="uHY-At-Gly"/>
+                    <constraint firstItem="UOz-h4-4b4" firstAttribute="centerX" secondItem="H2p-sc-9uM" secondAttribute="centerX" constant="-10" id="wn1-Tk-7xE"/>
+                    <constraint firstItem="0eQ-OM-o6B" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="1" id="yDf-VT-Yzk"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <connections>
+                <outlet property="arriveDateLabel" destination="UOz-h4-4b4" id="XO7-Ll-52o"/>
+                <outlet property="arriveLabel" destination="DhA-4J-f5k" id="KfM-Ir-dBR"/>
+                <outlet property="daysLabel" destination="TtJ-Hz-iFD" id="Fc2-jX-iJn"/>
+                <outlet property="exitDateLabel" destination="azI-ZR-W83" id="0ge-j7-OBe"/>
+                <outlet property="exitLabel" destination="mme-RZ-SfR" id="bb0-Co-WST"/>
+                <outlet property="travelIconImage" destination="0eQ-OM-o6B" id="RR7-Yd-eX0"/>
+            </connections>
+            <point key="canvasLocation" x="140.57971014492756" y="153.34821428571428"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="icnAutobus" width="31" height="20"/>
+        <namedColor name="Background body">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Labels">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

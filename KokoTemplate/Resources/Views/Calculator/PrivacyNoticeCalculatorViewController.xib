@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="24506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-bold.ttf">
+            <string>Circular-Bold</string>
+        </array>
+        <array key="lineto-circular-pro-book.ttf">
+            <string>Circular-Book</string>
+        </array>
+        <array key="lineto-circular-pro-medium.ttf">
+            <string>Circular-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="PrivacyNoticeCalculatorViewController">
+            <connections>
+                <outlet property="backButton" destination="KO8-uU-c29" id="nxh-sT-5VQ"/>
+                <outlet property="headerView" destination="wQY-nI-IgD" id="hZM-59-Y0D"/>
+                <outlet property="privacyBackButton" destination="U2x-gk-3BZ" id="rUa-Or-jUm"/>
+                <outlet property="privacyCalculatorScroll" destination="CWY-DF-LrZ" id="uPa-Cr-iPl"/>
+                <outlet property="privacyCalculatorView" destination="Azh-Sg-6hJ" id="h8r-yk-mQm"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="wQY-nI-IgD">
+                    <rect key="frame" x="0.0" y="0.0" width="393" height="75"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Calculadora para el retiro" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ysp-UH-i1O">
+                            <rect key="frame" x="57" y="38" width="210" height="24"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="24" id="tsz-fp-ofa"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Medium" family="Circular" pointSize="18"/>
+                            <color key="textColor" name="Labels"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="KO8-uU-c29">
+                            <rect key="frame" x="8" y="27" width="46" height="46"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="46" id="0uu-AN-eLq"/>
+                                <constraint firstAttribute="width" constant="46" id="XtP-8O-j3H"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <state key="normal" image="wv_left_icon">
+                                <color key="titleColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </state>
+                            <connections>
+                                <action selector="backButtonAction:" destination="-1" eventType="touchUpInside" id="5UY-nA-k2u"/>
+                            </connections>
+                        </button>
+                        <button hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="ncn-WD-QDC">
+                            <rect key="frame" x="346" y="28" width="44" height="44"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="44" id="7pP-fQ-cvh"/>
+                                <constraint firstAttribute="width" constant="44" id="F4f-NI-UIY"/>
+                            </constraints>
+                            <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                            <state key="normal" image="iconChat"/>
+                        </button>
+                        <imageView hidden="YES" clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="minibadge" translatesAutoresizingMaskIntoConstraints="NO" id="LwN-nM-o9v">
+                            <rect key="frame" x="370" y="35" width="15" height="15"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="15" id="HVI-lY-qwh"/>
+                                <constraint firstAttribute="width" constant="15" id="taZ-zl-Ofv"/>
+                            </constraints>
+                        </imageView>
+                    </subviews>
+                    <viewLayoutGuide key="safeArea" id="wlv-4Y-F4Y"/>
+                    <color key="backgroundColor" name="Background body"/>
+                    <constraints>
+                        <constraint firstAttribute="trailing" secondItem="ncn-WD-QDC" secondAttribute="trailing" constant="3" id="2cx-ki-xgU"/>
+                        <constraint firstItem="ncn-WD-QDC" firstAttribute="top" secondItem="wQY-nI-IgD" secondAttribute="top" constant="28" id="6L5-sI-jz1"/>
+                        <constraint firstAttribute="height" constant="75" id="8IX-KS-0hY"/>
+                        <constraint firstAttribute="bottom" secondItem="Ysp-UH-i1O" secondAttribute="bottom" constant="13" id="CPL-6a-koA"/>
+                        <constraint firstItem="wlv-4Y-F4Y" firstAttribute="trailing" secondItem="LwN-nM-o9v" secondAttribute="trailing" constant="8" id="Eda-fD-Ecd"/>
+                        <constraint firstItem="Ysp-UH-i1O" firstAttribute="leading" secondItem="KO8-uU-c29" secondAttribute="trailing" constant="3" id="FiD-PK-g6C"/>
+                        <constraint firstItem="LwN-nM-o9v" firstAttribute="top" secondItem="wQY-nI-IgD" secondAttribute="top" constant="35" id="MsM-lx-I5t"/>
+                        <constraint firstItem="KO8-uU-c29" firstAttribute="leading" secondItem="wQY-nI-IgD" secondAttribute="leading" constant="8" id="O0p-yv-I2b"/>
+                        <constraint firstAttribute="bottom" secondItem="KO8-uU-c29" secondAttribute="bottom" constant="2" id="VZV-7O-GcT"/>
+                    </constraints>
+                </view>
+                <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" showsHorizontalScrollIndicator="NO" translatesAutoresizingMaskIntoConstraints="NO" id="CWY-DF-LrZ">
+                    <rect key="frame" x="0.0" y="75" width="393" height="777"/>
+                    <color key="backgroundColor" name="Card_Background_Calculadora"/>
+                </scrollView>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="Q5M-cg-NOt"/>
+            <color key="backgroundColor" name="Card_Background_Calculadora"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="CWY-DF-LrZ" secondAttribute="bottom" id="TZz-06-ics"/>
+                <constraint firstItem="wQY-nI-IgD" firstAttribute="leading" secondItem="i5M-Pr-FkT" secondAttribute="leading" id="Z19-hO-S6L"/>
+                <constraint firstItem="wQY-nI-IgD" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" id="bqw-71-YZx"/>
+                <constraint firstItem="CWY-DF-LrZ" firstAttribute="top" secondItem="wQY-nI-IgD" secondAttribute="bottom" id="gBG-9c-hbC"/>
+                <constraint firstAttribute="trailing" secondItem="wQY-nI-IgD" secondAttribute="trailing" id="gaF-Tp-RIX"/>
+                <constraint firstItem="CWY-DF-LrZ" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" id="gwx-M9-Dei"/>
+                <constraint firstAttribute="trailing" secondItem="CWY-DF-LrZ" secondAttribute="trailing" id="rTE-m0-uDM"/>
+            </constraints>
+            <point key="canvasLocation" x="136.64122137404578" y="41.549295774647888"/>
+        </view>
+        <view contentMode="scaleToFill" id="Azh-Sg-6hJ">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="4240"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <subviews>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Aviso de privacidad" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="3cw-xL-P5k">
+                    <rect key="frame" x="10" y="38" width="373" height="21"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="21" id="Rs5-dQ-z8Y"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="20"/>
+                    <color key="textColor" name="Text_Highlights"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="U2x-gk-3BZ">
+                    <rect key="frame" x="54" y="4139" width="285" height="48"/>
+                    <color key="backgroundColor" name="Primary"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="48" id="72S-PX-1nL"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="16"/>
+                    <color key="tintColor" red="1" green="1" blue="1" alpha="1" colorSpace="calibratedRGB"/>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <state key="normal" title="Regresar"/>
+                    <connections>
+                        <action selector="backPrivacyViewAction:" destination="-1" eventType="touchUpInside" id="YeO-1U-Mog"/>
+                    </connections>
+                </button>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="mhN-lU-LQF">
+                    <rect key="frame" x="24" y="89" width="345" height="4020"/>
+                    <string key="text">De conformidad con la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (en lo sucesivo, la “Ley” o la “LFPDPPP”), el Reglamento de la Ley (el “Reglamento”) y los Lineamientos del Aviso de Privacidad (los “Lineamientos”), entre otras disposiciones aplicables y vigentes en los Estados Unidos Mexicanos (“México”), ponemos a disposición del titular de datos personales el siguiente:
+
+AVISO DE PRIVACIDAD (INTEGRAL) DESTINADO PARA CANDIDATOS Y COLABORADORES COPPEL
+I. Identidad y domicilio del responsable del tratamiento de los datos personales.
+En su carácter de Titular, le informamos los términos y condiciones bajo las cuales Coppel, S.A. de C.V. (en lo sucesivo “Coppel” o el “Responsable”) llevará a cabo el tratamiento de los datos personales que usted nos proporcione y se encuentren bajo nuestro control y ámbito de decisión razonable, así como la forma y los medios bajo los cuales podrá ejercer sus derechos a la privacidad, a ejercer control sobre sus datos personales y a la protección de los mismos, en apego a la Ley, el Reglamento, los Lineamientos y demás disposiciones aplicables.
+
+De la misma forma le informamos que durante el tratamiento de los datos personales que usted nos proporcione estableceremos las medidas necesarias para cumplir con los principios de licitud, calidad, consentimiento, información, finalidad, lealtad, proporcionalidad y responsabilidad que marca la Ley y el Reglamento.
+
+El domicilio de Coppel, para todos los efectos aplicables al presente Aviso de Privacidad y demás cuestiones relacionadas con el mismo, se encuentra ubicado en República No. 2855 Poniente Colonia Recursos Hidráulicos, Código Postal 80105, en la ciudad de Culiacán, Sinaloa.
+
+II. Datos personales que serán sometidos a tratamiento.
+Los datos personales que usted libre y voluntariamente proporcione a Coppel por cualquier medio que pongamos a su disposición, o que lleguen a nosotros a través de medios de acceso público, o por cualquier otra fuente lícita (en lo sucesivo y en su conjunto “Datos Personales”) considerando en todo momento los intereses que le asisten en términos de la Ley y el Reglamento, podrán incluir:
+
+Datos Personales Generales: Nombre, domicilio, dirección de correo electrónico, fecha y lugar de nacimiento, nacionalidad, números telefónicos fijos y/o móviles, estado civil,identificación oficial, formación profesional y académica, datos académicos, datos laborales, datos migratorios, geolocalización, y datos de la misma naturaleza y exclusivamente bajo esta categoría.
+Datos Financieros y/o Patrimoniales: Registro Federal de Contribuyentes, Clave Única de Registro de Población, información relacionada con cuentas y/o transacciones bancarias, relaciones patrimoniales, ingresos brutos y/o netos, y datos de la misma naturaleza y exclusivamente bajo esta categoría.
+Datos Sensibles: Datos biométricos consistentes en imagen facial, huellas dactilares y firma autógrafa digital; Datos sobre su estado de salud consistentes en historial médico, evaluaciones médicas, psicológicas y toxicológicas, grabación de voz y video, resultados de exámenes de conocimiento, pruebas de valores y honestidad.
+Como parte del proceso de alta de colaboradores y/o de la relación jurídica existente o pasada, Coppel podrá solicitarle y/o conservará copias de la documentación en donde consten o relacionada con los Datos Personales, misma que será igualmente resguardada con las medidas de seguridad técnicas, administrativas y físicas necesarias para proteger sus Datos Personales.
+
+Datos personales de terceros.
+Para cumplir con las obligaciones legalmente adquiridas con usted, Coppel tratará datos personales de identificación y de contacto de terceros que nos serán proporcionados por usted, en calidad de referencias personales, por lo que usted se obliga a informar a dichos terceros sobre el tratamiento de sus datos personales y el contenido de este Aviso de Privacidad.
+
+III. Finalidades para el tratamiento de sus Datos Personales.
+Los Datos Personales que tratamos conforme este Aviso de Privacidad serán utilizados únicamente para cumplir con las siguientes:
+
+(a) Finalidades Primarias o Finalidades Necesarias: Son aquellas que dan origen o que son necesarias para la consecución y cumplimiento de una relación jurídica (potencial, presente o pasada) entre usted y Coppel, es decir, para: (i) verificar, confirmar y validar la identidad del Titular, así como de las referencias señale; (ii) La evaluación y análisis del perfil del Titular, que puede incluir pruebas psicológicas, psicométricas, de honestidad y confianza, entre otras, a efecto de determinar si cuenta con las aptitudes necesarias para ocupar una plaza vacante en la plantilla laboral dentro Coppel S.A de C.V o de sus empresas filiales y/o subsidiarias; (iii) Solicitar referencias personales o laborales de los Titulares; (iv) Integración y actualización de los expedientes de los Titulares; (v) Remitir su expediente a la empresa filial y/o subsidiaria de la plaza vacante a ocupar; (vi) Llevar a cabo su registro en plataformas digitales que le provean de servicios complementarios; (vii) La actualización, almacenamiento y administración de los Datos Personales y/o Datos Personales Sensibles de los Titulares, (viii) dar cumplimiento a lo previsto en los contratos individuales o colectivos de trabajo, que en su caso sean celebrados; (ix) atención de requerimientos emitidos por cualquier autoridad competente; (x) elaboración de análisis y estadísticas para usos internos; (xi) brindarle acceso a nuestras instalaciones y evitar posibles riesgos dentro de las mismas; (xii) el cumplimiento de obligaciones que deriven de la relación jurídica entre Coppel y usted.
+
+IV. Transferencia de Datos Personales
+Coppel podrá revelar o transferir sus Datos Personales por requerimiento de la autoridad competente o en cualquier otro de los supuestos establecidos en los Artículos 10 y 37 de la LFPDPPP, para lo cual no se requiere el consentimiento del Titular de dichos datos personales conforme a la Ley y su Reglamento. En general, Coppel podrá revelar o transferir sus Datos Personales sin su consentimiento, en todos los casos de excepción previstos en la legislación aplicable.
+
+En este sentido, Coppel podrá llevar a cabo la transferencia de sus Datos Personales a cualesquier sociedad controladora, controlada, subsidiaria y/o afiliada que opere bajo los mismos estándares, procesos y/o políticas internas bajo los que opera Coppel.
+
+Los terceros y las entidades receptoras de Datos Personales, asumen las mismas obligaciones y/o responsabilidades de Coppel, de conformidad con lo descrito en el presente Aviso de Privacidad.
+
+Los Datos Personales que usted proporcione a Coppel podrán compilarse y fijarse en una base de datos propiedad exclusiva de Coppel, la cual tendrá un tratamiento limitado al cumplimiento de las finalidades previstas en el presente Aviso de Privacidad.
+
+V. Oficina de Datos Personales de Coppel
+El departamento responsable del tratamiento de los Datos Personales en Coppel es nuestra Oficina de Datos Personales con domicilio en República No. 2855 Poniente Colonia Recursos Hidráulicos, Código Postal 80105, en la ciudad de Culiacán, Sinaloa , con dirección de correo electrónico datospersonales@coppel.com.
+
+VI. Ejercicio de Derechos ARCO y Revocación del Consentimiento.
+Usted tiene derecho a (i) conocer qué Datos Personales tenemos de usted, para qué los utilizamos y las condiciones del uso que les damos (Acceso); (ii) solicitar la corrección de su información personal en caso de que esté desactualizada, sea inexacta o incompleta (Rectificación); (ii) solicitar la eliminación de sus Datos Personales de nuestros registros o bases de datos cuando considere que la misma no está siendo utilizada adecuadamente (Cancelación); y (ii) oponerse al uso de sus Datos Personales para finalidades secundarias (Oposición). Estos derechos se conocen como derechos ARCO.
+
+El Titular podrá ejercer en cualquier momento los derechos anteriormente citados, así como revocar el consentimiento otorgado a Coppel, presentando la respectiva solicitud de ejercicio de derechos ARCO (i) a través de nuestra página de Internet www.coppel.com, en la sección identificada como “Aviso de Privacidad”, dando click en el hipervínculo de “Derechos Arco”, y siguiendo el proceso que al efecto se establece y adjuntado los documentos que sean necesarios para su ejercicio, así como los que considere pertinentes para fundamentar su petición.
+
+También tiene derecho a revocar el consentimiento para el tratamiento de sus datos personales, mismo que podrá ser ejercido en cualquier momento, sin que se le atribuyan efectos retroactivos, siguiendo el procedimiento antes mencionado y adjuntando los documentos que sean necesarios. No obstante lo anterior, Coppel tendrá el derecho de tratar los datos personales señalados en el presente Aviso de Privacidad, hasta en tanto sean necesarios para cumplir con una obligación legalmente contraída por el Titular.
+
+Dichas solicitudes serán atendidas por nuestra Oficina de Datos Personales.
+
+La solicitud de ejercicio de derechos ARCO deberá contener:
+
+El nombre completo del Titular;
+Copia de los documentos que acrediten la identidad del Titular de los datos personales (Identificación oficial vigente / Pasaporte vigente) por ambos lados;
+En caso de que el Titular comparezca por medio de representante legal, éste último deberá también exhibir, por la misma vía, los documentos que acrediten la representación legal (i.e. carta poder simple firmada por el Titular, el apoderado y dos testigos, acompañada de una copia de las identificaciones del apoderado y los dos testigos);
+Descripción clara y precisa de los Datos Personales respecto de los que se busca ejercer alguno de los derechos ARCO;
+Cualquier otro elemento o documento que facilite la localización de los Datos Personales;
+Indicar las modificaciones a realizarse y/o las limitaciones al uso de los Datos Personales, y aportar la documentación que sustente su petición.
+Las solicitudes de ejercicio de derechos ARCO que se presenten conforme a esta sección, serán atendidas en un plazo no mayor a 20 (veinte) días hábiles contados a partir de la fecha en que se recibió la solicitud. Si su solicitud resulta procedente, se hará efectiva dentro de los 15 (quince) días hábiles siguientes a la fecha en que el Responsable comunique la respuesta.
+
+En caso de que la información proporcionada en su solicitud resulte errónea o insuficiente, o no se acompañen los documentos necesarios para acreditar su identidad o la representación legal, Coppel, dentro de los 5 (cinco) días hábiles siguientes a la recepción de su solicitud, requerirá que se subsanen las deficiencias para poder dar trámite a la misma. Este requerimiento deberá ser atendido por usted dentro de los 10 (diez) días hábiles siguientes a su recepción, de lo contrario su solicitud se tendrá por no presentada. En caso de que el Titular atienda el requerimiento de información, el plazo para que el Responsable dé respuesta a la solicitud empezará a correr al día siguiente de que el Titular haya atendido el requerimiento.
+
+Si transcurrido el término que señala la Ley y el Reglamento Coppel no diera respuesta a su solicitud, usted podrá iniciar el procedimiento de protección de derechos ARCO ante el Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales (INAI), cuyo domicilio se encuentra ubicado en Insurgentes Sur No. 3211 Col. Insurgentes Cuicuilco, Delegación Coyoacán, C.P. 04530, Distrito Federal, lo anterior de conformidad con los requerimientos que le sean informados por dicho Instituto en su debida oportunidad. Para consultar mayor información al respecto podrá visitar el sitio web del mismo en http://inicio.inai.org.mx.
+
+VII. Medidas de Seguridad y Control
+Coppel tiene implementadas medidas de seguridad administrativas, técnicas y físicas, derivadas de las mejores prácticas internacionales en cuanto a calidad y seguridad en el interés de proteger sus Datos Personales contra daño, pérdida, alteración, destrucción, uso, acceso o tratamiento no autorizado, mismas que igualmente exigimos sean cumplidas por nuestros socios y aliados comerciales, aun tratándose de servicios que prestan las empresas controladoras, controladas, subsidiarias y/o afiliadas de Coppel.
+
+VIII. Modificaciones al Aviso de Privacidad
+Coppel se reserva el derecho de efectuar en cualquier momento modificaciones al presente aviso de privacidad, ya sea por actualizarse alguno de los supuestos establecidos en la Ley y que atiendan a algún cambio sustancial en Coppel, o bien derivado de cualquier modificación que afecte características de los datos personales recabados, así como las finalidades previstas en este Aviso de Privacidad.
+
+En caso de que exista algún cambio sustancial en este Aviso de Privacidad, se le comunicará mediante cualquiera de los siguientes medios: a) página de Internet de Coppel (Coppel.com); b) en forma escrita; c) llamada telefónica; d) medios electrónicos; o e) por cualquier medio óptico, sonoro, visual u otro que la tecnología permita ahora o en lo futuro
+
+Última actualización 12 de marzo de 2021.</string>
+                    <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="12"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="RHu-lY-8xQ"/>
+            <color key="backgroundColor" name="Card_Background_Calculadora"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="3cw-xL-P5k" secondAttribute="trailing" constant="10" id="Bee-f6-WqA"/>
+                <constraint firstItem="U2x-gk-3BZ" firstAttribute="leading" secondItem="RHu-lY-8xQ" secondAttribute="leading" constant="54" id="Ggb-Hm-Sje"/>
+                <constraint firstItem="3cw-xL-P5k" firstAttribute="top" secondItem="Azh-Sg-6hJ" secondAttribute="top" constant="38" id="GjX-Up-Be6"/>
+                <constraint firstItem="RHu-lY-8xQ" firstAttribute="trailing" secondItem="mhN-lU-LQF" secondAttribute="trailing" constant="24" id="Jru-Vr-IP0"/>
+                <constraint firstItem="mhN-lU-LQF" firstAttribute="top" secondItem="3cw-xL-P5k" secondAttribute="bottom" constant="30" id="MTD-SD-vTG"/>
+                <constraint firstItem="mhN-lU-LQF" firstAttribute="leading" secondItem="RHu-lY-8xQ" secondAttribute="leading" constant="24" id="MzN-lL-kAg"/>
+                <constraint firstAttribute="bottom" secondItem="U2x-gk-3BZ" secondAttribute="bottom" constant="53" id="Rbg-qZ-075"/>
+                <constraint firstItem="3cw-xL-P5k" firstAttribute="leading" secondItem="Azh-Sg-6hJ" secondAttribute="leading" constant="10" id="jJn-ve-Puu"/>
+                <constraint firstItem="U2x-gk-3BZ" firstAttribute="top" secondItem="mhN-lU-LQF" secondAttribute="bottom" constant="30" id="nwy-Bz-bKK"/>
+                <constraint firstItem="RHu-lY-8xQ" firstAttribute="trailing" secondItem="U2x-gk-3BZ" secondAttribute="trailing" constant="54" id="yHg-Ai-Qbv"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <point key="canvasLocation" x="1000.763358778626" y="435.21126760563385"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="iconChat" width="25" height="24"/>
+        <image name="minibadge" width="12" height="12"/>
+        <image name="wv_left_icon" width="25" height="24"/>
+        <namedColor name="Background body">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Card_Background_Calculadora">
+            <color red="0.93699997663497925" green="0.93699997663497925" blue="0.93699997663497925" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Labels">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Primary">
+            <color red="0.10980392156862745" green="0.25882352941176473" blue="0.90980392156862744" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Text_Highlights">
+            <color red="0.0" green="0.34900000691413879" blue="0.6119999885559082" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

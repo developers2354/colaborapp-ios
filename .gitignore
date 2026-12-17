@@ -1,0 +1,21 @@
+KokoTemplate/SupportFiles/GoogleService-Info-prod.plist
+# See http://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Xcode
+*.pbxuser
+!Pods/Target Support Files/Pods-*.debug.xcconfig
+!Pods/Target Support Files/Pods-*.release.xcconfig
+.DS_Store
+KokoTemplate/.DS_Store
+# Build/
+Build/
+*.build
+*.ipa
+*.xcworkspace
+
+# Other
+*.DS_Store
+Pods/
+
+# Google
+KokoTemplate/GoogleService-Info*.plist

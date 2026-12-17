@@ -1,0 +1,41 @@
+/* 
+  Localizable.strings
+  Welcome
+
+  Created by Milos Pesic on 2/17/20.
+  Copyright © 2020 Incode. All rights reserved.
+*/
+
+"intro.btnGetStarted" = "GET STARTED";
+"intro.btnCheckStatus" = "CHECK STATUS";
+"intro.btnStartOver" = "START OVER";
+"intro.versionTitle" = "Build:";
+"intro.regionTitle" = "Region:";
+"intro.regionTitle.loading" = "Loading...";
+"intro.environmentTitle" = "Environment:";
+"intro.termsOfServiceTitle" = "Terms of Service";
+"intro.andLabel" = "and";
+"intro.privacyPolicyTitle" = "Privacy Policy";
+"intro.conferenceURLTitle" = "Review results at:\n";
+"intro.acceptingTermsDesc" = "By continuing, you agree to Incode's\n";
+
+"captureOnly.title" = "Capture Only Mode";
+"captureOnly.backButtonTitle" = "Back";
+"captureOnly.idCaptureButtonTitle" = "Credencial de elector";
+"captureOnly.selfieCaptureButtonTitle" = "Selfie";
+"captureOnly.documentCaptureButtonTitle" = "Document";
+"captureOnly.videoSelfieCaptureButtonTitle" = "Video Selfie";
+"captureOnly.allButtonTitle" = "All";
+
+"signature.title" = "Digital signature";
+"signature.description" = "Please sign in the box below to create your digital signature for signing the document.";
+
+"thanks.title" = "Thank you!";
+"thanks.subtitle" = "You’ve successfully completed\nthe onboarding process.";
+"thanks.btnRestart" = "RESTART ONBOARDING";
+"thanks.titleFailure" = "Process was not\ncompleted";
+"thanks.subtitleFailure" = "We’re unable to onboard you\nremotely, please proceed to\nthe nearest branch.";
+
+"err.oooops.title" = "Something went wrong";
+"err.oooops.msg" = "Please try again";
+"dialog.ok" = "OK";

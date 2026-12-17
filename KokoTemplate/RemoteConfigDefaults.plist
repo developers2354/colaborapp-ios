@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+   Property List.plist
+   KokoTemplate
+
+   Created by Sergio on 12/18/17.
+   Copyright (c) 2017 Kokonut. All rights reserved.
+-->
+<plist version="1.0">
+    <dict>
+        <key>loading_phrase</key>
+        <string>Fetching config...</string>
+        <key>welcome_enabled</key>
+        <false/>
+        <key>tutorial_enabled</key>
+        <true/>
+        <key>maintenance_enabled</key>
+        <false/>
+        <key>account_activation</key>
+        <false/>
+        <key>fb_enabled</key>
+        <true/>
+        <key>tw_enabled</key>
+        <true/>
+        <key>g_enabled</key>
+        <true/>
+        <key>profile_enabled</key>
+        <true/>
+        <key>contact_enabled</key>
+        <true/>
+        <key>faq_enabled</key>
+        <true/>
+        <key>content_enabled</key>
+        <true/>
+        <key>welcome_enabled</key>
+        <true/>
+        <key>welcome_enabled</key>
+        <true/>
+        <key>welcome_enabled</key>
+        <true/>
+        <key>welcome_enabled</key>
+        <true/>
+        <key>welcome_enabled</key>
+        <true/>
+    </dict>
+</plist>

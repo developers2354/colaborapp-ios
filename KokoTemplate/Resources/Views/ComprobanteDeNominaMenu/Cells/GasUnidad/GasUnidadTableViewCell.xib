@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="dark"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-medium.ttf">
+            <string>Circular-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="gasUnitTableViewCell" id="KGk-i7-Jjw" customClass="GasUnidadTableViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="44"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="icnArrowDown" translatesAutoresizingMaskIntoConstraints="NO" id="7Gw-oS-l3k">
+                        <rect key="frame" x="21" y="10" width="23" height="24"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="23" id="Jl2-z9-oCo"/>
+                        </constraints>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hwR-ah-Yvr">
+                        <rect key="frame" x="46" y="13" width="238" height="16"/>
+                        <fontDescription key="fontDescription" name="Circular-Medium" family="Circular" pointSize="15"/>
+                        <color key="textColor" name="Labels"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <color key="backgroundColor" name="Background body"/>
+                <constraints>
+                    <constraint firstItem="7Gw-oS-l3k" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="21" id="3q0-QJ-JWU"/>
+                    <constraint firstAttribute="bottom" secondItem="7Gw-oS-l3k" secondAttribute="bottom" constant="10" id="B2Q-b9-Fe8"/>
+                    <constraint firstAttribute="trailingMargin" secondItem="hwR-ah-Yvr" secondAttribute="trailing" constant="20" id="CtI-Bz-LpE"/>
+                    <constraint firstItem="7Gw-oS-l3k" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="10" id="Jf8-cs-Xit"/>
+                    <constraint firstItem="hwR-ah-Yvr" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="topMargin" constant="2" id="Jnu-NU-F1m"/>
+                    <constraint firstAttribute="bottomMargin" secondItem="hwR-ah-Yvr" secondAttribute="bottom" constant="4" id="c70-k8-QTc"/>
+                    <constraint firstItem="hwR-ah-Yvr" firstAttribute="leading" secondItem="7Gw-oS-l3k" secondAttribute="trailing" constant="2" id="r4z-Y9-dye"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="aW0-zy-SZf"/>
+            <color key="backgroundColor" name="Background body"/>
+            <connections>
+                <outlet property="unitImage" destination="7Gw-oS-l3k" id="CI6-8u-J6f"/>
+                <outlet property="unitLabel" destination="hwR-ah-Yvr" id="tkQ-tD-aTe"/>
+            </connections>
+            <point key="canvasLocation" x="56" y="48.575712143928037"/>
+        </tableViewCell>
+    </objects>
+    <resources>
+        <image name="icnArrowDown" width="40" height="40"/>
+        <namedColor name="Background body">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Labels">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-book.ttf">
+            <string>Circular-Book</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="LetterCell" id="gTV-IL-0wX" customClass="EmplomentLetterCollectionViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="130" height="130"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="130" height="130"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" translatesAutoresizingMaskIntoConstraints="NO" id="oOa-YP-EJ8">
+                        <rect key="frame" x="20" y="0.0" width="90" height="74"/>
+                    </imageView>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="2" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="UEF-oj-hRL">
+                        <rect key="frame" x="0.0" y="82" width="130" height="37"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="37" id="He9-Wa-eZV"/>
+                        </constraints>
+                        <string key="text">Constancia laboral
+Linea 2</string>
+                        <fontDescription key="fontDescription" name="Circular-Book" family="Circular" pointSize="12"/>
+                        <color key="textColor" red="0.0078431372550000003" green="0.41960784309999999" blue="0.70980392160000005" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="SEy-5g-ep8"/>
+            <constraints>
+                <constraint firstAttribute="bottom" secondItem="UEF-oj-hRL" secondAttribute="bottom" constant="11" id="2dD-dB-oiO"/>
+                <constraint firstItem="UEF-oj-hRL" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="Xh4-gB-q4X"/>
+                <constraint firstItem="oOa-YP-EJ8" firstAttribute="centerX" secondItem="gTV-IL-0wX" secondAttribute="centerX" id="a4C-Ki-3vm"/>
+                <constraint firstItem="oOa-YP-EJ8" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="20" id="bie-fD-qZb"/>
+                <constraint firstItem="UEF-oj-hRL" firstAttribute="top" secondItem="oOa-YP-EJ8" secondAttribute="bottom" constant="8" id="fM2-AY-FMv"/>
+                <constraint firstItem="oOa-YP-EJ8" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="fhc-Gd-r6x"/>
+                <constraint firstItem="oOa-YP-EJ8" firstAttribute="centerX" secondItem="UEF-oj-hRL" secondAttribute="centerX" id="gPz-ES-DNV"/>
+            </constraints>
+            <size key="customSize" width="150" height="125"/>
+            <connections>
+                <outlet property="letterImage" destination="oOa-YP-EJ8" id="9Kq-zY-WcQ"/>
+                <outlet property="letterNameLabel" destination="UEF-oj-hRL" id="zvf-UX-RBK"/>
+            </connections>
+            <point key="canvasLocation" x="159.42028985507247" y="129.91071428571428"/>
+        </collectionViewCell>
+    </objects>
+</document>

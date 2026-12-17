@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="22155" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina4_7" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22131"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-medium.ttf">
+            <string>Circular-Medium</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="MessageCenterViewController">
+            <connections>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="voO-ST-CrV">
+                    <rect key="frame" x="0.0" y="0.0" width="375" height="75"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="CENTRO DE MENSAJES" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="CfW-36-7e1">
+                            <rect key="frame" x="57" y="38" width="203" height="24"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="24" id="qlk-0v-2CU"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" name="Circular-Medium" family="Circular" pointSize="18"/>
+                            <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="wSN-ey-OZS">
+                            <rect key="frame" x="8" y="27" width="46" height="46"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="46" id="1oD-Xq-8Gc"/>
+                                <constraint firstAttribute="width" constant="46" id="UHe-45-baJ"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                            <state key="normal" image="wv_left_icon">
+                                <color key="titleColor" red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                            </state>
+                            <connections>
+                                <action selector="backToHomeAction:" destination="-1" eventType="touchUpInside" id="ctG-84-iZV"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <viewLayoutGuide key="safeArea" id="BBr-dd-Qyc"/>
+                    <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <constraints>
+                        <constraint firstItem="CfW-36-7e1" firstAttribute="leading" secondItem="wSN-ey-OZS" secondAttribute="trailing" constant="3" id="Clj-Np-MUe"/>
+                        <constraint firstAttribute="height" constant="75" id="Ka6-qh-6HB"/>
+                        <constraint firstAttribute="bottom" secondItem="CfW-36-7e1" secondAttribute="bottom" constant="13" id="qTc-n7-ajz"/>
+                        <constraint firstAttribute="bottom" secondItem="wSN-ey-OZS" secondAttribute="bottom" constant="2" id="rAB-bx-o0K"/>
+                        <constraint firstItem="wSN-ey-OZS" firstAttribute="leading" secondItem="voO-ST-CrV" secondAttribute="leading" constant="8" id="uE1-bK-m5X"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="Q5M-cg-NOt"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="voO-ST-CrV" firstAttribute="trailing" secondItem="Q5M-cg-NOt" secondAttribute="trailing" id="6ul-qS-51z"/>
+                <constraint firstItem="voO-ST-CrV" firstAttribute="leading" secondItem="Q5M-cg-NOt" secondAttribute="leading" id="a17-XZ-EQS"/>
+                <constraint firstItem="voO-ST-CrV" firstAttribute="top" secondItem="i5M-Pr-FkT" secondAttribute="top" id="xSN-2p-z3V"/>
+            </constraints>
+            <point key="canvasLocation" x="57" y="94"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="wv_left_icon" width="40" height="40"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,119 @@
+//
+//  PrefixHeader.pch
+//  KokoTemplate
+//
+//  Created by Christian on 09/11/17.
+//  Copyright © 2017 Kokonut. All rights reserved.
+//
+
+#ifndef PrefixHeader_pch
+#define PrefixHeader_pch
+
+// Include any system framework and library headers here that should be included in all compilation units.
+// You will also need to set the Prefix Header build setting of one or more of your targets to reference this file.
+
+#import "Animations.h"
+#import "SWRevealViewController.h"
+#import <SDWebImage/UIImageView+WebCache.h>
+#import "UIBaseButton.h"
+#import <Realm/Realm.h>
+#import "Constants.h"
+#import "BaseWSResponseVO.h"
+#import "LocalizedStringRealm.h"
+#import "UserVO.h"
+#import "Colaborador.h"
+#import "UserVM.h"
+#import "UserServiceVO.h"
+#import "UserServiceVM.h"
+#import "UserPayrollsVO.h"
+#import "UserPayrollsVM.h"
+#import "DatosPensionVO.h"
+#import "FechaCorteCuentaVO.h"
+#import "FechaGasolinaVO.h"
+#import "FechasAguinaldoVO.h"
+#import "FechasUtilidadesVO.h"
+#import "FechasNominasVO.h"
+#import "FechasPensionesVO.h"
+#import "Parser.h"
+#import "YBHud.h"
+#import "DateFormtats.h"
+#import "ViewController.h"
+#import "AskPermissionsViewController.h"
+#import "MenuViewController.h"
+#import "Reachability.h"
+#import "ReachabilityManager.h"
+#import "WSCaller.h"
+#import "LoginViewController.h"
+#import "WorkerHolidayWS.h"
+#import "AlertMessageVO.h"
+#import "UserSingleton.h"
+#import "SimplePersistance.h"
+#import "DashboardViewController.h"
+#import "ComprobanteDeNominaMenuViewController.h"
+#import "BenefitsMainViewController.h"
+#import "RequestForExpensesViewController.h"
+#import "RequestControlsViewController.h"
+#import "PollsViewController.h"
+#import "AlertWithdrawSavingsViewController.h"
+#import "PollsCheck.h"
+#import "UITextForm.h"
+#import "Fonts.h"
+#import "Colors.h"
+#import "Styles.h"
+#import "StylesForTextField.h"
+#import "LoginWSFacade.h"
+#import "ActionSheets.h"
+#import "LegalsVO.h"
+#import "ContentVO.h"
+#import "ContentTableViewCell.h"
+#import "DashboardCollectionViewCell.h"
+#import "FaqVO.h"
+#import "WelcomeVO.h"
+#import "TutorialVO.h"
+#import "FAQTableViewCell.h"
+#import "ContactVO.h"
+#import "SocialNetworksTableViewCell.h"
+#import "PhoneContactTableViewCell.h"
+#import "AdressContactTableViewCell.h"
+#import "GeneralTimer.h"
+#import "SNCollectionViewCell.h"
+#import "AnalyticsUtils.h"
+#import "UIApplication+AppVersion.h"
+#import "AlertViewController.h"
+#import "AlertMessageViewController.h"
+#import "URLValidator.h"
+#import "LocalizedVO.h"
+#import "LanguageVO.h"
+#import "ConfigurationVO.h"
+#import "GetSectionIDandImage.h"
+#import "RealmFacade.h"
+#import "TopAlertViewController.h"
+#import "LanguageLocalizationVO.h"
+#import "MessageNavigation.h"
+#import "LogOutHelper.h"
+#import "BenefitsMainWSFacade.h"
+#import <objc/runtime.h>
+#import "Utils.h"
+#import "EmployeePhotoCache.h"
+#import "Alerts.h"
+#import "HandleTouchView.h"
+#import "RealmInitialConfig.h"
+#import "GeneralTimerWSFacade.h"
+#import "ModuleCheck.h"
+#import "SectionsVO.h"
+#import "SubSectionVO.h"
+#import <FSCalendar.h>
+
+#import <ZendeskCoreSDK/ZendeskCoreSDK.h>
+#import <SupportProvidersSDK/SupportProvidersSDK.h>
+#import <AnswerBotProvidersSDK/AnswerBotProvidersSDK.h>
+#import <ChatProvidersSDK/ChatProvidersSDK.h>
+
+#import <MessagingSDK/MessagingSDK.h>
+
+
+#import <FirebaseRemoteConfig/FIRRemoteConfig.h>
+#import <FirebaseCore/FirebaseCore.h>
+#import <FirebaseAuth/FIRAuth.h>
+@import FirebaseStorage;
+#endif /* PrefixHeader_pch */

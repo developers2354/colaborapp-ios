@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="lineto-circular-pro-bold.ttf">
+            <string>Circular-Bold</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" reuseIdentifier="BenefitsListCollectionCell" id="gTV-IL-0wX" customClass="BenefitsListCollectionViewCell">
+            <rect key="frame" x="0.0" y="0.0" width="147" height="180"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="147" height="180"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="eOS-lV-Kuy">
+                        <rect key="frame" x="0.0" y="0.0" width="147" height="180"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Logo_Coppel_Blue_up_duo" translatesAutoresizingMaskIntoConstraints="NO" id="wF4-Rx-kkT">
+                                <rect key="frame" x="16" y="16" width="115" height="105.5"/>
+                            </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="EBp-Jo-aKq">
+                                <rect key="frame" x="0.0" y="137.5" width="147" height="42.5"/>
+                                <color key="backgroundColor" name="Background body"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="42.5" id="i0T-vE-7v7"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Circular-Bold" family="Circular" pointSize="12"/>
+                                <color key="textColor" name="Labels"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" alpha="0.10000000000000001" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="AAQ-st-2a1">
+                                <rect key="frame" x="0.0" y="137" width="147" height="1"/>
+                                <color key="backgroundColor" name="Labels"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="1" id="gvb-fe-cjW"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" name="Background body"/>
+                        <color key="tintColor" white="1" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstAttribute="bottom" secondItem="EBp-Jo-aKq" secondAttribute="bottom" id="7go-BR-0JK"/>
+                            <constraint firstItem="wF4-Rx-kkT" firstAttribute="top" secondItem="eOS-lV-Kuy" secondAttribute="top" constant="16" id="Jrk-e5-PWu"/>
+                            <constraint firstItem="EBp-Jo-aKq" firstAttribute="top" secondItem="wF4-Rx-kkT" secondAttribute="bottom" constant="16" id="LVx-k6-Z7B"/>
+                            <constraint firstAttribute="trailing" secondItem="EBp-Jo-aKq" secondAttribute="trailing" id="MdK-vT-1VV"/>
+                            <constraint firstAttribute="trailing" secondItem="AAQ-st-2a1" secondAttribute="trailing" id="gzK-YL-meA"/>
+                            <constraint firstAttribute="trailing" secondItem="wF4-Rx-kkT" secondAttribute="trailing" constant="16" id="qdJ-in-F0H"/>
+                            <constraint firstItem="AAQ-st-2a1" firstAttribute="leading" secondItem="eOS-lV-Kuy" secondAttribute="leading" id="sXk-gD-aOM"/>
+                            <constraint firstItem="EBp-Jo-aKq" firstAttribute="leading" secondItem="eOS-lV-Kuy" secondAttribute="leading" id="seZ-E8-mAK"/>
+                            <constraint firstItem="wF4-Rx-kkT" firstAttribute="leading" secondItem="eOS-lV-Kuy" secondAttribute="leading" constant="16" id="ujI-ck-hME"/>
+                            <constraint firstAttribute="bottom" secondItem="AAQ-st-2a1" secondAttribute="bottom" constant="42" id="xL5-ch-7pq"/>
+                        </constraints>
+                    </view>
+                </subviews>
+            </view>
+            <viewLayoutGuide key="safeArea" id="SEy-5g-ep8"/>
+            <constraints>
+                <constraint firstAttribute="trailing" secondItem="eOS-lV-Kuy" secondAttribute="trailing" id="4H8-ay-kmI"/>
+                <constraint firstItem="eOS-lV-Kuy" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="CGA-AZ-WWN"/>
+                <constraint firstItem="eOS-lV-Kuy" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="FIi-Tx-aFa"/>
+                <constraint firstAttribute="bottom" secondItem="eOS-lV-Kuy" secondAttribute="bottom" id="fcI-Qe-xt8"/>
+            </constraints>
+            <connections>
+                <outlet property="benefitCuponLogoImage" destination="wF4-Rx-kkT" id="zcr-vi-ir9"/>
+                <outlet property="completeView" destination="eOS-lV-Kuy" id="IZ1-jj-aMn"/>
+                <outlet property="discountLabel" destination="EBp-Jo-aKq" id="Czm-Bq-JHv"/>
+            </connections>
+            <point key="canvasLocation" x="141" y="79"/>
+        </collectionViewCell>
+    </objects>
+    <resources>
+        <image name="Logo_Coppel_Blue_up_duo" width="159" height="74"/>
+        <namedColor name="Background body">
+            <color red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Labels">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+    </resources>
+</document>
